@@ -1,0 +1,1035 @@
+{
+  "webots_version": "R2025a Nightly Build 26/11/2026 (commit 20bf9e65c87f6e98cea213964014a9fdaadfb058)",
+  "host_os": "macOS 27.0 (Build 26A428, Darwin 27.0.0, arm64, Apple M2)",
+  "upstream_repo": "https://github.com/reshamrajs/webots-robotics-sim",
+  "upstream_commit": "95c5db2fca5efbaf3923150c16110c0427e87542",
+  "part_a": {
+    "default": {
+      "runs": [
+        {
+          "file": "swarm_default_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 6.191288891430192,
+              "mean_speed_mps": 0.051732026165024994,
+              "stuck_pct": 1.0695187165775402
+            },
+            "e-puck2": {
+              "path_m": 6.229592527969849,
+              "mean_speed_mps": 0.052052076604026144,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck3": {
+              "path_m": 6.4389187001363135,
+              "mean_speed_mps": 0.05380112550247588,
+              "stuck_pct": 2.1390374331550803
+            },
+            "e-puck4": {
+              "path_m": 6.66796647254034,
+              "mean_speed_mps": 0.05571496049916728,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck5": {
+              "path_m": 6.979551321929862,
+              "mean_speed_mps": 0.05831844353216796,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 6.501463582801311,
+          "mean_speed_mps": 0.05432372646057245,
+          "mean_stuck_pct": 1.8181818181818183,
+          "worst_stuck_pct": 2.9411764705882355,
+          "coverage_pct": 81.25
+        },
+        {
+          "file": "swarm_default_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 6.191288891430192,
+              "mean_speed_mps": 0.051732026165024994,
+              "stuck_pct": 1.0695187165775402
+            },
+            "e-puck2": {
+              "path_m": 6.229592527969849,
+              "mean_speed_mps": 0.052052076604026144,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck3": {
+              "path_m": 6.4389187001363135,
+              "mean_speed_mps": 0.05380112550247588,
+              "stuck_pct": 2.1390374331550803
+            },
+            "e-puck4": {
+              "path_m": 6.66796647254034,
+              "mean_speed_mps": 0.05571496049916728,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck5": {
+              "path_m": 6.979551321929862,
+              "mean_speed_mps": 0.05831844353216796,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 6.501463582801311,
+          "mean_speed_mps": 0.05432372646057245,
+          "mean_stuck_pct": 1.8181818181818183,
+          "worst_stuck_pct": 2.9411764705882355,
+          "coverage_pct": 81.25
+        },
+        {
+          "file": "swarm_default_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 6.191288891430192,
+              "mean_speed_mps": 0.051732026165024994,
+              "stuck_pct": 1.0695187165775402
+            },
+            "e-puck2": {
+              "path_m": 6.229592527969849,
+              "mean_speed_mps": 0.052052076604026144,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck3": {
+              "path_m": 6.4389187001363135,
+              "mean_speed_mps": 0.05380112550247588,
+              "stuck_pct": 2.1390374331550803
+            },
+            "e-puck4": {
+              "path_m": 6.66796647254034,
+              "mean_speed_mps": 0.05571496049916728,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck5": {
+              "path_m": 6.979551321929862,
+              "mean_speed_mps": 0.05831844353216796,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 6.501463582801311,
+          "mean_speed_mps": 0.05432372646057245,
+          "mean_stuck_pct": 1.8181818181818183,
+          "worst_stuck_pct": 2.9411764705882355,
+          "coverage_pct": 81.25
+        }
+      ],
+      "mean_path_m": 6.501463582801311,
+      "sd_path_m": 0.0,
+      "mean_speed_mps": 0.05432372646057245,
+      "sd_speed_mps": 0.0,
+      "mean_stuck_pct": 1.8181818181818183,
+      "sd_stuck_pct": 0.0,
+      "worst_stuck_mean_pct": 2.9411764705882355,
+      "worst_stuck_sd_pct": 0.0,
+      "coverage_mean_pct": 81.25,
+      "coverage_sd_pct": 0.0
+    },
+    "cruise=0.9": {
+      "runs": [
+        {
+          "file": "swarm_cruise-0.9_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 10.29567108355592,
+              "mean_speed_mps": 0.08602666346554078,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck2": {
+              "path_m": 10.023398908352922,
+              "mean_speed_mps": 0.08375166200161198,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck3": {
+              "path_m": 10.440617460015028,
+              "mean_speed_mps": 0.08723777957900257,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck4": {
+              "path_m": 10.961369665019886,
+              "mean_speed_mps": 0.09158898450050038,
+              "stuck_pct": 3.4759358288770055
+            },
+            "e-puck5": {
+              "path_m": 11.466127137406229,
+              "mean_speed_mps": 0.0958065435946376,
+              "stuck_pct": 4.010695187165775
+            }
+          },
+          "mean_path_m": 10.637436850869998,
+          "mean_speed_mps": 0.08888232662825865,
+          "mean_stuck_pct": 3.6898395721925135,
+          "worst_stuck_pct": 4.278074866310161,
+          "coverage_pct": 81.640625
+        },
+        {
+          "file": "swarm_cruise-0.9_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 10.29567108355592,
+              "mean_speed_mps": 0.08602666346554078,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck2": {
+              "path_m": 10.023398908352922,
+              "mean_speed_mps": 0.08375166200161198,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck3": {
+              "path_m": 10.440617460015028,
+              "mean_speed_mps": 0.08723777957900257,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck4": {
+              "path_m": 10.961369665019886,
+              "mean_speed_mps": 0.09158898450050038,
+              "stuck_pct": 3.4759358288770055
+            },
+            "e-puck5": {
+              "path_m": 11.466127137406229,
+              "mean_speed_mps": 0.0958065435946376,
+              "stuck_pct": 4.010695187165775
+            }
+          },
+          "mean_path_m": 10.637436850869998,
+          "mean_speed_mps": 0.08888232662825865,
+          "mean_stuck_pct": 3.6898395721925135,
+          "worst_stuck_pct": 4.278074866310161,
+          "coverage_pct": 81.640625
+        },
+        {
+          "file": "swarm_cruise-0.9_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 10.29567108355592,
+              "mean_speed_mps": 0.08602666346554078,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck2": {
+              "path_m": 10.023398908352922,
+              "mean_speed_mps": 0.08375166200161198,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck3": {
+              "path_m": 10.440617460015028,
+              "mean_speed_mps": 0.08723777957900257,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck4": {
+              "path_m": 10.961369665019886,
+              "mean_speed_mps": 0.09158898450050038,
+              "stuck_pct": 3.4759358288770055
+            },
+            "e-puck5": {
+              "path_m": 11.466127137406229,
+              "mean_speed_mps": 0.0958065435946376,
+              "stuck_pct": 4.010695187165775
+            }
+          },
+          "mean_path_m": 10.637436850869998,
+          "mean_speed_mps": 0.08888232662825865,
+          "mean_stuck_pct": 3.6898395721925135,
+          "worst_stuck_pct": 4.278074866310161,
+          "coverage_pct": 81.640625
+        }
+      ],
+      "mean_path_m": 10.637436850869998,
+      "sd_path_m": 0.0,
+      "mean_speed_mps": 0.08888232662825864,
+      "sd_speed_mps": 1.6996749443881478e-17,
+      "mean_stuck_pct": 3.6898395721925135,
+      "sd_stuck_pct": 0.0,
+      "worst_stuck_mean_pct": 4.278074866310161,
+      "worst_stuck_sd_pct": 0.0,
+      "coverage_mean_pct": 81.640625,
+      "coverage_sd_pct": 0.0
+    }
+  },
+  "part_b": {
+    "default": {
+      "runs": [
+        {
+          "file": "pioneer_default_r1.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 81.94679520713808,
+              "mean_speed_mps": 0.4564772460290668,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 81.94679520713808,
+          "mean_speed_mps": 0.4564772460290668,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 21.09375
+        },
+        {
+          "file": "pioneer_default_r2.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 81.94679520713808,
+              "mean_speed_mps": 0.4564772460290668,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 81.94679520713808,
+          "mean_speed_mps": 0.4564772460290668,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 21.09375
+        },
+        {
+          "file": "pioneer_default_r3.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 81.94679520713808,
+              "mean_speed_mps": 0.4564772460290668,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 81.94679520713808,
+          "mean_speed_mps": 0.4564772460290668,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 21.09375
+        }
+      ],
+      "mean_path_m": 81.94679520713808,
+      "sd_path_m": 0.0,
+      "mean_stuck_pct": 0.0,
+      "sd_stuck_pct": 0.0,
+      "coverage_mean_pct": 21.09375,
+      "coverage_sd_pct": 0.0
+    },
+    "bubble=0.15": {
+      "runs": [
+        {
+          "file": "pioneer_bubble-0.15_r1.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 13.371918416314674,
+              "mean_speed_mps": 0.07448706782706481,
+              "stuck_pct": 79.14438502673796
+            }
+          },
+          "mean_path_m": 13.371918416314674,
+          "mean_speed_mps": 0.07448706782706481,
+          "mean_stuck_pct": 79.14438502673796,
+          "worst_stuck_pct": 79.14438502673796,
+          "coverage_pct": 12.109375
+        },
+        {
+          "file": "pioneer_bubble-0.15_r2.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 13.371918416314674,
+              "mean_speed_mps": 0.07448706782706481,
+              "stuck_pct": 79.14438502673796
+            }
+          },
+          "mean_path_m": 13.371918416314674,
+          "mean_speed_mps": 0.07448706782706481,
+          "mean_stuck_pct": 79.14438502673796,
+          "worst_stuck_pct": 79.14438502673796,
+          "coverage_pct": 12.109375
+        },
+        {
+          "file": "pioneer_bubble-0.15_r3.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 13.371918416314674,
+              "mean_speed_mps": 0.07448706782706481,
+              "stuck_pct": 79.14438502673796
+            }
+          },
+          "mean_path_m": 13.371918416314674,
+          "mean_speed_mps": 0.07448706782706481,
+          "mean_stuck_pct": 79.14438502673796,
+          "worst_stuck_pct": 79.14438502673796,
+          "coverage_pct": 12.109375
+        }
+      ],
+      "mean_path_m": 13.371918416314676,
+      "sd_path_m": 2.175583928816829e-15,
+      "mean_stuck_pct": 79.14438502673796,
+      "sd_stuck_pct": 0.0,
+      "coverage_mean_pct": 12.109375,
+      "coverage_sd_pct": 0.0
+    },
+    "k_turn=0.5": {
+      "runs": [
+        {
+          "file": "pioneer_k_turn-0.5_r1.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 74.3419847962844,
+              "mean_speed_mps": 0.41411533420390145,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 74.3419847962844,
+          "mean_speed_mps": 0.41411533420390145,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 28.515625
+        },
+        {
+          "file": "pioneer_k_turn-0.5_r2.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 74.3419847962844,
+              "mean_speed_mps": 0.41411533420390145,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 74.3419847962844,
+          "mean_speed_mps": 0.41411533420390145,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 28.515625
+        },
+        {
+          "file": "pioneer_k_turn-0.5_r3.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 74.3419847962844,
+              "mean_speed_mps": 0.41411533420390145,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 74.3419847962844,
+          "mean_speed_mps": 0.41411533420390145,
+          "mean_stuck_pct": 0.0,
+          "worst_stuck_pct": 0.0,
+          "coverage_pct": 28.515625
+        }
+      ],
+      "mean_path_m": 74.3419847962844,
+      "sd_path_m": 0.0,
+      "mean_stuck_pct": 0.0,
+      "sd_stuck_pct": 0.0,
+      "coverage_mean_pct": 28.515625,
+      "coverage_sd_pct": 0.0
+    }
+  },
+  "ex1": {
+    "0.2": {
+      "runs": [
+        {
+          "file": "ex1_cruise-0.2_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 2.5394875207075613,
+              "mean_speed_mps": 0.021218979952436174,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 2.6455068721637054,
+              "mean_speed_mps": 0.02210483683291866,
+              "stuck_pct": 0.0
+            },
+            "e-puck3": {
+              "path_m": 2.7295240564566714,
+              "mean_speed_mps": 0.022806852076008282,
+              "stuck_pct": 0.0
+            },
+            "e-puck4": {
+              "path_m": 2.817185961082759,
+              "mean_speed_mps": 0.023539321198886687,
+              "stuck_pct": 0.0
+            },
+            "e-puck5": {
+              "path_m": 2.915591100493877,
+              "mean_speed_mps": 0.02436155665519616,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 2.7294591021809147,
+          "mean_speed_mps": 0.022806309343089193,
+          "mean_stuck_pct": 0.05347593582887701,
+          "worst_stuck_pct": 0.26737967914438504,
+          "coverage_pct": 56.25
+        },
+        {
+          "file": "ex1_cruise-0.2_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 2.5394875207075613,
+              "mean_speed_mps": 0.021218979952436174,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 2.6455068721637054,
+              "mean_speed_mps": 0.02210483683291866,
+              "stuck_pct": 0.0
+            },
+            "e-puck3": {
+              "path_m": 2.7295240564566714,
+              "mean_speed_mps": 0.022806852076008282,
+              "stuck_pct": 0.0
+            },
+            "e-puck4": {
+              "path_m": 2.817185961082759,
+              "mean_speed_mps": 0.023539321198886687,
+              "stuck_pct": 0.0
+            },
+            "e-puck5": {
+              "path_m": 2.915591100493877,
+              "mean_speed_mps": 0.02436155665519616,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 2.7294591021809147,
+          "mean_speed_mps": 0.022806309343089193,
+          "mean_stuck_pct": 0.05347593582887701,
+          "worst_stuck_pct": 0.26737967914438504,
+          "coverage_pct": 56.25
+        },
+        {
+          "file": "ex1_cruise-0.2_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 2.5394875207075613,
+              "mean_speed_mps": 0.021218979952436174,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 2.6455068721637054,
+              "mean_speed_mps": 0.02210483683291866,
+              "stuck_pct": 0.0
+            },
+            "e-puck3": {
+              "path_m": 2.7295240564566714,
+              "mean_speed_mps": 0.022806852076008282,
+              "stuck_pct": 0.0
+            },
+            "e-puck4": {
+              "path_m": 2.817185961082759,
+              "mean_speed_mps": 0.023539321198886687,
+              "stuck_pct": 0.0
+            },
+            "e-puck5": {
+              "path_m": 2.915591100493877,
+              "mean_speed_mps": 0.02436155665519616,
+              "stuck_pct": 0.0
+            }
+          },
+          "mean_path_m": 2.7294591021809147,
+          "mean_speed_mps": 0.022806309343089193,
+          "mean_stuck_pct": 0.05347593582887701,
+          "worst_stuck_pct": 0.26737967914438504,
+          "coverage_pct": 56.25
+        }
+      ],
+      "coverage_mean_pct": 56.25,
+      "coverage_sd_pct": 0.0,
+      "worst_stuck_mean_pct": 0.26737967914438504,
+      "worst_stuck_sd_pct": 0.0
+    },
+    "0.4": {
+      "runs": [
+        {
+          "file": "ex1_cruise-0.4_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 4.830886719234896,
+              "mean_speed_mps": 0.04036502940537179,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 5.177090013267874,
+              "mean_speed_mps": 0.043257770832786376,
+              "stuck_pct": 1.3368983957219251
+            },
+            "e-puck3": {
+              "path_m": 5.241337523371049,
+              "mean_speed_mps": 0.04379459829019927,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 5.165038109986903,
+              "mean_speed_mps": 0.043157069769275594,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck5": {
+              "path_m": 5.7146494072826615,
+              "mean_speed_mps": 0.047749410154434,
+              "stuck_pct": 0.8021390374331551
+            }
+          },
+          "mean_path_m": 5.225800354628676,
+          "mean_speed_mps": 0.0436647756904134,
+          "mean_stuck_pct": 0.9625668449197861,
+          "worst_stuck_pct": 1.6042780748663101,
+          "coverage_pct": 76.953125
+        },
+        {
+          "file": "ex1_cruise-0.4_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 4.830886719234896,
+              "mean_speed_mps": 0.04036502940537179,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 5.177090013267874,
+              "mean_speed_mps": 0.043257770832786376,
+              "stuck_pct": 1.3368983957219251
+            },
+            "e-puck3": {
+              "path_m": 5.241337523371049,
+              "mean_speed_mps": 0.04379459829019927,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 5.165038109986903,
+              "mean_speed_mps": 0.043157069769275594,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck5": {
+              "path_m": 5.7146494072826615,
+              "mean_speed_mps": 0.047749410154434,
+              "stuck_pct": 0.8021390374331551
+            }
+          },
+          "mean_path_m": 5.225800354628676,
+          "mean_speed_mps": 0.0436647756904134,
+          "mean_stuck_pct": 0.9625668449197861,
+          "worst_stuck_pct": 1.6042780748663101,
+          "coverage_pct": 76.953125
+        },
+        {
+          "file": "ex1_cruise-0.4_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 4.830886719234896,
+              "mean_speed_mps": 0.04036502940537179,
+              "stuck_pct": 0.26737967914438504
+            },
+            "e-puck2": {
+              "path_m": 5.177090013267874,
+              "mean_speed_mps": 0.043257770832786376,
+              "stuck_pct": 1.3368983957219251
+            },
+            "e-puck3": {
+              "path_m": 5.241337523371049,
+              "mean_speed_mps": 0.04379459829019927,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 5.165038109986903,
+              "mean_speed_mps": 0.043157069769275594,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck5": {
+              "path_m": 5.7146494072826615,
+              "mean_speed_mps": 0.047749410154434,
+              "stuck_pct": 0.8021390374331551
+            }
+          },
+          "mean_path_m": 5.225800354628676,
+          "mean_speed_mps": 0.0436647756904134,
+          "mean_stuck_pct": 0.9625668449197861,
+          "worst_stuck_pct": 1.6042780748663101,
+          "coverage_pct": 76.953125
+        }
+      ],
+      "coverage_mean_pct": 76.953125,
+      "coverage_sd_pct": 0.0,
+      "worst_stuck_mean_pct": 1.6042780748663101,
+      "worst_stuck_sd_pct": 0.0
+    },
+    "0.6": {
+      "runs": [
+        {
+          "file": "ex1_cruise-0.6_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 7.249558671524067,
+              "mean_speed_mps": 0.0605745209853281,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck2": {
+              "path_m": 7.363408322390624,
+              "mean_speed_mps": 0.06152580483280935,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck3": {
+              "path_m": 5.644103627641464,
+              "mean_speed_mps": 0.047159956781763566,
+              "stuck_pct": 28.074866310160427
+            },
+            "e-puck4": {
+              "path_m": 7.939610795849012,
+              "mean_speed_mps": 0.06634033084766888,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck5": {
+              "path_m": 8.168678798234197,
+              "mean_speed_mps": 0.06825433487829376,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 7.273072043127873,
+          "mean_speed_mps": 0.060770989665172734,
+          "mean_stuck_pct": 6.684491978609626,
+          "worst_stuck_pct": 28.074866310160427,
+          "coverage_pct": 82.421875
+        },
+        {
+          "file": "ex1_cruise-0.6_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 7.249558671524067,
+              "mean_speed_mps": 0.0605745209853281,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck2": {
+              "path_m": 7.363408322390624,
+              "mean_speed_mps": 0.06152580483280935,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck3": {
+              "path_m": 5.644103627641464,
+              "mean_speed_mps": 0.047159956781763566,
+              "stuck_pct": 28.074866310160427
+            },
+            "e-puck4": {
+              "path_m": 7.939610795849012,
+              "mean_speed_mps": 0.06634033084766888,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck5": {
+              "path_m": 8.168678798234197,
+              "mean_speed_mps": 0.06825433487829376,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 7.273072043127873,
+          "mean_speed_mps": 0.060770989665172734,
+          "mean_stuck_pct": 6.684491978609626,
+          "worst_stuck_pct": 28.074866310160427,
+          "coverage_pct": 82.421875
+        },
+        {
+          "file": "ex1_cruise-0.6_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 7.249558671524067,
+              "mean_speed_mps": 0.0605745209853281,
+              "stuck_pct": 0.8021390374331551
+            },
+            "e-puck2": {
+              "path_m": 7.363408322390624,
+              "mean_speed_mps": 0.06152580483280935,
+              "stuck_pct": 1.8716577540106951
+            },
+            "e-puck3": {
+              "path_m": 5.644103627641464,
+              "mean_speed_mps": 0.047159956781763566,
+              "stuck_pct": 28.074866310160427
+            },
+            "e-puck4": {
+              "path_m": 7.939610795849012,
+              "mean_speed_mps": 0.06634033084766888,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck5": {
+              "path_m": 8.168678798234197,
+              "mean_speed_mps": 0.06825433487829376,
+              "stuck_pct": 1.0695187165775402
+            }
+          },
+          "mean_path_m": 7.273072043127873,
+          "mean_speed_mps": 0.060770989665172734,
+          "mean_stuck_pct": 6.684491978609626,
+          "worst_stuck_pct": 28.074866310160427,
+          "coverage_pct": 82.421875
+        }
+      ],
+      "coverage_mean_pct": 82.421875,
+      "coverage_sd_pct": 0.0,
+      "worst_stuck_mean_pct": 28.074866310160427,
+      "worst_stuck_sd_pct": 0.0
+    },
+    "0.8": {
+      "runs": [
+        {
+          "file": "ex1_cruise-0.8_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 9.239693850229756,
+              "mean_speed_mps": 0.07720332428333686,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck2": {
+              "path_m": 9.202348532958908,
+              "mean_speed_mps": 0.07689128119116734,
+              "stuck_pct": 3.2085561497326203
+            },
+            "e-puck3": {
+              "path_m": 9.8688749274428,
+              "mean_speed_mps": 0.0824605191129913,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 9.974347144148462,
+              "mean_speed_mps": 0.08334180434616027,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck5": {
+              "path_m": 10.36036894876906,
+              "mean_speed_mps": 0.08656725391685377,
+              "stuck_pct": 3.4759358288770055
+            }
+          },
+          "mean_path_m": 9.729126680709797,
+          "mean_speed_mps": 0.08129283657010192,
+          "mean_stuck_pct": 2.7272727272727275,
+          "worst_stuck_pct": 3.4759358288770055,
+          "coverage_pct": 85.15625
+        },
+        {
+          "file": "ex1_cruise-0.8_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 9.239693850229756,
+              "mean_speed_mps": 0.07720332428333686,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck2": {
+              "path_m": 9.202348532958908,
+              "mean_speed_mps": 0.07689128119116734,
+              "stuck_pct": 3.2085561497326203
+            },
+            "e-puck3": {
+              "path_m": 9.8688749274428,
+              "mean_speed_mps": 0.0824605191129913,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 9.974347144148462,
+              "mean_speed_mps": 0.08334180434616027,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck5": {
+              "path_m": 10.36036894876906,
+              "mean_speed_mps": 0.08656725391685377,
+              "stuck_pct": 3.4759358288770055
+            }
+          },
+          "mean_path_m": 9.729126680709797,
+          "mean_speed_mps": 0.08129283657010192,
+          "mean_stuck_pct": 2.7272727272727275,
+          "worst_stuck_pct": 3.4759358288770055,
+          "coverage_pct": 85.15625
+        },
+        {
+          "file": "ex1_cruise-0.8_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 9.239693850229756,
+              "mean_speed_mps": 0.07720332428333686,
+              "stuck_pct": 2.9411764705882355
+            },
+            "e-puck2": {
+              "path_m": 9.202348532958908,
+              "mean_speed_mps": 0.07689128119116734,
+              "stuck_pct": 3.2085561497326203
+            },
+            "e-puck3": {
+              "path_m": 9.8688749274428,
+              "mean_speed_mps": 0.0824605191129913,
+              "stuck_pct": 1.6042780748663101
+            },
+            "e-puck4": {
+              "path_m": 9.974347144148462,
+              "mean_speed_mps": 0.08334180434616027,
+              "stuck_pct": 2.406417112299465
+            },
+            "e-puck5": {
+              "path_m": 10.36036894876906,
+              "mean_speed_mps": 0.08656725391685377,
+              "stuck_pct": 3.4759358288770055
+            }
+          },
+          "mean_path_m": 9.729126680709797,
+          "mean_speed_mps": 0.08129283657010192,
+          "mean_stuck_pct": 2.7272727272727275,
+          "worst_stuck_pct": 3.4759358288770055,
+          "coverage_pct": 85.15625
+        }
+      ],
+      "coverage_mean_pct": 85.15625,
+      "coverage_sd_pct": 0.0,
+      "worst_stuck_mean_pct": 3.4759358288770055,
+      "worst_stuck_sd_pct": 0.0
+    },
+    "1.0": {
+      "runs": [
+        {
+          "file": "ex1_cruise-1.0_r1.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 11.238864920233844,
+              "mean_speed_mps": 0.09390762800997529,
+              "stuck_pct": 2.6737967914438503
+            },
+            "e-puck2": {
+              "path_m": 9.783257189553616,
+              "mean_speed_mps": 0.08174513026030762,
+              "stuck_pct": 16.577540106951872
+            },
+            "e-puck3": {
+              "path_m": 11.188997655769656,
+              "mean_speed_mps": 0.0934909563483427,
+              "stuck_pct": 4.545454545454546
+            },
+            "e-puck4": {
+              "path_m": 11.832527245315978,
+              "mean_speed_mps": 0.09886804182249313,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck5": {
+              "path_m": 12.337032532883198,
+              "mean_speed_mps": 0.10308349375737966,
+              "stuck_pct": 5.614973262032086
+            }
+          },
+          "mean_path_m": 11.27613590875126,
+          "mean_speed_mps": 0.09421905003969969,
+          "mean_stuck_pct": 6.737967914438502,
+          "worst_stuck_pct": 16.577540106951872,
+          "coverage_pct": 86.328125
+        },
+        {
+          "file": "ex1_cruise-1.0_r2.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 11.238864920233844,
+              "mean_speed_mps": 0.09390762800997529,
+              "stuck_pct": 2.6737967914438503
+            },
+            "e-puck2": {
+              "path_m": 9.783257189553616,
+              "mean_speed_mps": 0.08174513026030762,
+              "stuck_pct": 16.577540106951872
+            },
+            "e-puck3": {
+              "path_m": 11.188997655769656,
+              "mean_speed_mps": 0.0934909563483427,
+              "stuck_pct": 4.545454545454546
+            },
+            "e-puck4": {
+              "path_m": 11.832527245315978,
+              "mean_speed_mps": 0.09886804182249313,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck5": {
+              "path_m": 12.337032532883198,
+              "mean_speed_mps": 0.10308349375737966,
+              "stuck_pct": 5.614973262032086
+            }
+          },
+          "mean_path_m": 11.27613590875126,
+          "mean_speed_mps": 0.09421905003969969,
+          "mean_stuck_pct": 6.737967914438502,
+          "worst_stuck_pct": 16.577540106951872,
+          "coverage_pct": 86.328125
+        },
+        {
+          "file": "ex1_cruise-1.0_r3.csv",
+          "per_robot": {
+            "e-puck1": {
+              "path_m": 11.238864920233844,
+              "mean_speed_mps": 0.09390762800997529,
+              "stuck_pct": 2.6737967914438503
+            },
+            "e-puck2": {
+              "path_m": 9.783257189553616,
+              "mean_speed_mps": 0.08174513026030762,
+              "stuck_pct": 16.577540106951872
+            },
+            "e-puck3": {
+              "path_m": 11.188997655769656,
+              "mean_speed_mps": 0.0934909563483427,
+              "stuck_pct": 4.545454545454546
+            },
+            "e-puck4": {
+              "path_m": 11.832527245315978,
+              "mean_speed_mps": 0.09886804182249313,
+              "stuck_pct": 4.278074866310161
+            },
+            "e-puck5": {
+              "path_m": 12.337032532883198,
+              "mean_speed_mps": 0.10308349375737966,
+              "stuck_pct": 5.614973262032086
+            }
+          },
+          "mean_path_m": 11.27613590875126,
+          "mean_speed_mps": 0.09421905003969969,
+          "mean_stuck_pct": 6.737967914438502,
+          "worst_stuck_pct": 16.577540106951872,
+          "coverage_pct": 86.328125
+        }
+      ],
+      "coverage_mean_pct": 86.328125,
+      "coverage_sd_pct": 0.0,
+      "worst_stuck_mean_pct": 16.577540106951872,
+      "worst_stuck_sd_pct": 0.0
+    }
+  },
+  "ex6": {
+    "explore=0.8": {
+      "runs": [
+        {
+          "file": "ex6_explore-0.8_r1.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 62.16680116282223,
+              "mean_speed_mps": 0.3462945697572539,
+              "stuck_pct": 1.4260249554367201
+            }
+          },
+          "mean_path_m": 62.16680116282223,
+          "mean_speed_mps": 0.3462945697572539,
+          "mean_stuck_pct": 1.4260249554367201,
+          "worst_stuck_pct": 1.4260249554367201,
+          "coverage_pct": 45.703125
+        },
+        {
+          "file": "ex6_explore-0.8_r2.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 62.16680116282223,
+              "mean_speed_mps": 0.3462945697572539,
+              "stuck_pct": 1.4260249554367201
+            }
+          },
+          "mean_path_m": 62.16680116282223,
+          "mean_speed_mps": 0.3462945697572539,
+          "mean_stuck_pct": 1.4260249554367201,
+          "worst_stuck_pct": 1.4260249554367201,
+          "coverage_pct": 45.703125
+        },
+        {
+          "file": "ex6_explore-0.8_r3.csv",
+          "per_robot": {
+            "pioneer": {
+              "path_m": 62.16680116282223,
+              "mean_speed_mps": 0.3462945697572539,
+              "stuck_pct": 1.4260249554367201
+            }
+          },
+          "mean_path_m": 62.16680116282223,
+          "mean_speed_mps": 0.3462945697572539,
+          "mean_stuck_pct": 1.4260249554367201,
+          "worst_stuck_pct": 1.4260249554367201,
+          "coverage_pct": 45.703125
+        }
+      ],
+      "mean_path_m": 62.16680116282223,
+      "mean_stuck_pct": 1.4260249554367201,
+      "coverage_mean_pct": 45.703125,
+      "coverage_sd_pct": 0.0
+    }
+  }
+}

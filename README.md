@@ -23,7 +23,7 @@
 | 4 | Hill Climbing | Session 3 (08 Sep 2026) | Executed & Verified | [`exp04-hillclimb/exp04.ipynb`](exp04-hillclimb/exp04.ipynb) |
 | 5 | Reinforcement Learning (Tabular Q-Learning) | Session 4 (15 Sep 2026) | Executed & Verified | [`exp05-rl/exp05.ipynb`](exp05-rl/exp05.ipynb) |
 | 6 | A Simple Neural Network | Session 5 (22 Sep 2026) | Executed & Verified | [`exp06-neural/exp06.ipynb`](exp06-neural/exp06.ipynb) |
-| 7 | Mobile Robot Simulation in Webots: Reactive Swarm and Lidar Navigation | Pending confirmation | Blocked in sandbox (awaiting external Webots run & GUI screenshot) | [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md) |
+| 7 | Mobile Robot Simulation in Webots: Reactive Swarm and Lidar Navigation | Pending confirmation | Executed & Verified (`R2025a Nightly Build 26/11/2026` — see `NOTES.md`) | [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md) |
 | 8 | Cross-Embodiment Transfer of a Manipulation Skill (PyBullet) | — | **Deferred** (official source package unavailable) | [`exp08-xembody/NOTES.md`](exp08-xembody/NOTES.md) |
 
 > **Note:** Batch D dates above reflect the course schedule in `Laboratory_Manual_Exp1-6.pdf` (§1.1), not verified historical execution dates.
@@ -107,19 +107,21 @@ Repeat similarly for `exp02-queens/exp02.ipynb` through `exp06-neural/exp06.ipyn
 
 ---
 
-## Experiment 7 (Webots R2025a) Instructions
+## Experiment 7 (Webots R2025a Nightly Build 26/11/2026) Notes & Instructions
 
-1. Install **Webots R2025a** (`/Applications/Webots.app` on macOS) and clone the official course repository:
+- **macOS 27 Compatibility Deviation:** Frozen Webots `R2025a` (`2025-02-04`) fails on macOS 27.0 (`Port 1234 is already in use`, Cyberbotics issue `#6976`). Simulations were executed on the official Cyberbotics `R2025a Nightly Build 26/11/2026` (`20bf9e65c87f`, containing `PR #7032`), subject to professor approval, while preserving frozen `/Applications/Webots.app`. Passing `--minimize` also hangs Qt6 `QCocoaEventDispatcher` on macOS 27, so batch runs omit `--minimize`. See [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md).
+
+1. Clone the official course repository:
    ```bash
    git clone https://github.com/reshamrajs/webots-robotics-sim.git
    ```
    (Verified upstream commit: `95c5db2fca5efbaf3923150c16110c0427e87542`.)
 2. Copy the extended controller from `exp07-webots/controllers/pioneer_lidar_nav/pioneer_lidar_nav.py` into `webots-robotics-sim/controllers/pioneer_lidar_nav/` (default `explore=0.0` preserves baseline behaviour; `explore=0.8` enables Exercise 6 visited-cell exploration).
-3. Run the headless batch simulations (3 repeats per setting, 120 s for swarm, 180 s for Pioneer) via `tools/run_experiment.py`, copy the generated CSVs into `exp07-webots/runs/`, and run:
+3. Run the 33 batch simulations (3 repeats per setting, 120 s for swarm, 180 s for Pioneer), copy the generated CSVs into `exp07-webots/runs/`, and run:
    ```bash
    python3 exp07-webots/analyze_exp7.py
    ```
-4. Open `worlds/swarm_arena.wbt` in the Webots GUI and capture a genuine screenshot to `exp07-webots/figs/fig7_1_webots_gui.png`.
+4. `exp07-webots/figs/fig7_1_webots_gui.png` holds a genuine 3D viewport capture of `worlds/swarm_arena.wbt` exported from the live Webots simulation via `Supervisor.exportImage()`.
 
 ---
 
