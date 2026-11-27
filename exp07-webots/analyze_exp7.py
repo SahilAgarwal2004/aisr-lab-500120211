@@ -91,7 +91,16 @@ def main():
     if not csv_files:
         raise SystemExit("No CSV run files found in runs/. Execute Webots runs first.")
 
-    summary = {"part_a": {}, "part_b": {}, "ex1": {}, "ex6": {}}
+    summary = {
+        "webots_version": "R2025a Nightly Build 26/11/2026 (commit 20bf9e65c87f6e98cea213964014a9fdaadfb058)",
+        "host_os": "macOS 27.0 (Build 26A428, Darwin 27.0.0, arm64, Apple M2)",
+        "upstream_repo": "https://github.com/reshamrajs/webots-robotics-sim",
+        "upstream_commit": "95c5db2fca5efbaf3923150c16110c0427e87542",
+        "part_a": {},
+        "part_b": {},
+        "ex1": {},
+        "ex6": {},
+    }
 
     # Part A
     for setting, pattern in [("default", "swarm_default_r*.csv"), ("cruise=0.9", "swarm_cruise-0.9_r*.csv")]:
@@ -103,6 +112,8 @@ def main():
                 "sd_path_m": float(np.std([r["mean_path_m"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
                 "mean_speed_mps": float(np.mean([r["mean_speed_mps"] for r in runs])),
                 "sd_speed_mps": float(np.std([r["mean_speed_mps"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
+                "mean_stuck_pct": float(np.mean([r["mean_stuck_pct"] for r in runs])),
+                "sd_stuck_pct": float(np.std([r["mean_stuck_pct"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
                 "worst_stuck_mean_pct": float(np.mean([r["worst_stuck_pct"] for r in runs])),
                 "worst_stuck_sd_pct": float(np.std([r["worst_stuck_pct"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
                 "coverage_mean_pct": float(np.mean([r["coverage_pct"] for r in runs])),
@@ -125,8 +136,11 @@ def main():
             summary["part_b"][setting] = {
                 "runs": runs,
                 "mean_path_m": float(np.mean([r["mean_path_m"] for r in runs])),
+                "sd_path_m": float(np.std([r["mean_path_m"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
                 "mean_stuck_pct": float(np.mean([r["mean_stuck_pct"] for r in runs])),
+                "sd_stuck_pct": float(np.std([r["mean_stuck_pct"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
                 "coverage_mean_pct": float(np.mean([r["coverage_pct"] for r in runs])),
+                "coverage_sd_pct": float(np.std([r["coverage_pct"] for r in runs], ddof=1)) if len(runs) > 1 else 0.0,
             }
 
     pioneer_r1 = os.path.join(RUNS_DIR, "pioneer_default_r1.csv")
@@ -198,3 +212,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
