@@ -1,0 +1,98 @@
+{
+  "local_maxima": [
+    {
+      "index": 31,
+      "x": 0.517529,
+      "fx": 0.249575,
+      "is_global": false
+    },
+    {
+      "index": 88,
+      "x": 1.469115,
+      "fx": 0.258121,
+      "is_global": false
+    },
+    {
+      "index": 165,
+      "x": 2.754591,
+      "fx": 1.022628,
+      "is_global": false
+    },
+    {
+      "index": 316,
+      "x": 5.275459,
+      "fx": 0.090114,
+      "is_global": false
+    },
+    {
+      "index": 458,
+      "x": 7.646077,
+      "fx": 1.550239,
+      "is_global": true
+    },
+    {
+      "index": 530,
+      "x": 8.84808,
+      "fx": -0.444719,
+      "is_global": false
+    },
+    {
+      "index": 596,
+      "x": 9.949917,
+      "fx": -0.972858,
+      "is_global": false
+    }
+  ],
+  "global_max": {
+    "index": 458,
+    "x": 7.646077,
+    "fx": 1.550239,
+    "is_global": true
+  },
+  "table_4_1": {
+    "n": 8,
+    "trials": 200,
+    "successes": 25,
+    "p": 0.125,
+    "p_pct": 12.5
+  },
+  "table_4_2": [
+    {
+      "k": 1,
+      "trials": 200,
+      "successes": 29,
+      "measured_pct": 14.5,
+      "predicted_pct": 12.5
+    },
+    {
+      "k": 2,
+      "trials": 200,
+      "successes": 51,
+      "measured_pct": 25.5,
+      "predicted_pct": 23.44
+    },
+    {
+      "k": 5,
+      "trials": 200,
+      "successes": 112,
+      "measured_pct": 56.0,
+      "predicted_pct": 48.71
+    },
+    {
+      "k": 10,
+      "trials": 200,
+      "successes": 156,
+      "measured_pct": 78.0,
+      "predicted_pct": 73.69
+    },
+    {
+      "k": 20,
+      "trials": 200,
+      "successes": 195,
+      "measured_pct": 97.5,
+      "predicted_pct": 93.08
+    }
+  ],
+  "k_99": 35,
+  "k_99_exact": 34.4875
+}
