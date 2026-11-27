@@ -1,0 +1,377 @@
+{
+  "table_1_1": {
+    "sampling_rate_hz": 500.0,
+    "record_length_s": 2.0,
+    "num_samples": 1000,
+    "freq_resolution_hz": 0.5,
+    "nyquist_hz": 250.0
+  },
+  "table_1_2": [
+    {
+      "component": "First",
+      "set_hz": 5.0,
+      "measured_hz": 5.0,
+      "set_amplitude": 1.0,
+      "measured_amplitude": 1.0078
+    },
+    {
+      "component": "Second",
+      "set_hz": 20.0,
+      "measured_hz": 20.0,
+      "set_amplitude": 0.5,
+      "measured_amplitude": 0.4917
+    },
+    {
+      "component": "Third",
+      "set_hz": 50.0,
+      "measured_hz": 50.0,
+      "set_amplitude": 0.25,
+      "measured_amplitude": 0.2521
+    }
+  ],
+  "spectral_leakage": {
+    "T_s": 1.7,
+    "N": 850,
+    "df_hz": 0.588235,
+    "components": [
+      {
+        "component": "First",
+        "set_hz": 5.0,
+        "cycles_in_T": 8.5,
+        "set_amplitude": 1.0,
+        "nearest_peak_hz": 4.7059,
+        "peak_amplitude": 0.6643,
+        "left_bin_hz": 4.1176,
+        "left_bin_amp": 0.219,
+        "right_bin_hz": 5.2941,
+        "right_bin_amp": 0.6273,
+        "bins_window": [
+          {
+            "freq_hz": 3.5294,
+            "amp": 0.145
+          },
+          {
+            "freq_hz": 4.1176,
+            "amp": 0.219
+          },
+          {
+            "freq_hz": 4.7059,
+            "amp": 0.6643
+          },
+          {
+            "freq_hz": 5.2941,
+            "amp": 0.6273
+          },
+          {
+            "freq_hz": 5.8824,
+            "amp": 0.1886
+          }
+        ]
+      },
+      {
+        "component": "Second",
+        "set_hz": 20.0,
+        "cycles_in_T": 34.0,
+        "set_amplitude": 0.5,
+        "nearest_peak_hz": 20.0,
+        "peak_amplitude": 0.4859,
+        "left_bin_hz": 19.4118,
+        "left_bin_amp": 0.0308,
+        "right_bin_hz": 20.5882,
+        "right_bin_amp": 0.0051,
+        "bins_window": [
+          {
+            "freq_hz": 18.8235,
+            "amp": 0.0103
+          },
+          {
+            "freq_hz": 19.4118,
+            "amp": 0.0308
+          },
+          {
+            "freq_hz": 20.0,
+            "amp": 0.4859
+          },
+          {
+            "freq_hz": 20.5882,
+            "amp": 0.0051
+          },
+          {
+            "freq_hz": 21.1765,
+            "amp": 0.0198
+          }
+        ]
+      },
+      {
+        "component": "Third",
+        "set_hz": 50.0,
+        "cycles_in_T": 85.0,
+        "set_amplitude": 0.25,
+        "nearest_peak_hz": 50.0,
+        "peak_amplitude": 0.2587,
+        "left_bin_hz": 49.4118,
+        "left_bin_amp": 0.0091,
+        "right_bin_hz": 50.5882,
+        "right_bin_amp": 0.0059,
+        "bins_window": [
+          {
+            "freq_hz": 48.8235,
+            "amp": 0.0055
+          },
+          {
+            "freq_hz": 49.4118,
+            "amp": 0.0091
+          },
+          {
+            "freq_hz": 50.0,
+            "amp": 0.2587
+          },
+          {
+            "freq_hz": 50.5882,
+            "amp": 0.0059
+          },
+          {
+            "freq_hz": 51.1765,
+            "amp": 0.0171
+          }
+        ]
+      }
+    ]
+  },
+  "aliasing": {
+    "fs_a_hz": 8.0,
+    "T_a_s": 1.0,
+    "N_a": 8,
+    "nyquist_hz": 4.0,
+    "true_freq_hz": 5.0,
+    "aliased_peak_hz": 3.0,
+    "expected_aliased_hz": 3.0
+  },
+  "pendulum_damping": {
+    "g_m_s2": 9.81,
+    "L_m": 1.0,
+    "T0_s": 2.006067,
+    "theta0_deg": 40.0,
+    "T_s": 20.0,
+    "n_points": 4000,
+    "damping_coefficients": [
+      0.0,
+      0.3,
+      2.0
+    ],
+    "summary": {
+      "0.0": {
+        "b": 0.0,
+        "label": "undamped b=0",
+        "max_angle_deg": 40.0,
+        "min_angle_deg": -40.0,
+        "final_angle_deg": -20.128897,
+        "final_omega_rad_s": 1.841693
+      },
+      "0.3": {
+        "b": 0.3,
+        "label": "light b=0.3",
+        "max_angle_deg": 40.0,
+        "min_angle_deg": -34.1475,
+        "final_angle_deg": 1.593723,
+        "final_omega_rad_s": 0.058934
+      },
+      "2.0": {
+        "b": 2.0,
+        "label": "heavy b=2.0",
+        "max_angle_deg": 40.0,
+        "min_angle_deg": -13.4728,
+        "final_angle_deg": -0.0,
+        "final_omega_rad_s": -0.0
+      }
+    }
+  },
+  "table_1_3": [
+    {
+      "theta0_deg": 5.0,
+      "period_zc_s": 2.007,
+      "period_spec_s": 2.0002,
+      "ratio_to_T0": 1.0005,
+      "ratio_spec_to_T0": 0.9971,
+      "num_cycles": 29
+    },
+    {
+      "theta0_deg": 45.0,
+      "period_zc_s": 2.0863,
+      "period_spec_s": 2.0691,
+      "ratio_to_T0": 1.04,
+      "ratio_spec_to_T0": 1.0314,
+      "num_cycles": 28
+    },
+    {
+      "theta0_deg": 95.0,
+      "period_zc_s": 2.4174,
+      "period_spec_s": 2.4002,
+      "ratio_to_T0": 1.205,
+      "ratio_spec_to_T0": 1.1965,
+      "num_cycles": 24
+    },
+    {
+      "theta0_deg": 135.0,
+      "period_zc_s": 3.0652,
+      "period_spec_s": 3.0003,
+      "ratio_to_T0": 1.5279,
+      "ratio_spec_to_T0": 1.4956,
+      "num_cycles": 18
+    },
+    {
+      "theta0_deg": 175.0,
+      "period_zc_s": 5.7728,
+      "period_spec_s": 6.0005,
+      "ratio_to_T0": 2.8777,
+      "ratio_spec_to_T0": 2.9912,
+      "num_cycles": 9
+    }
+  ],
+  "dense_amplitude_sweep": [
+    {
+      "theta0_deg": 5.0,
+      "period_zc_s": 2.007,
+      "period_spec_s": 2.0002,
+      "ratio_to_T0": 1.0005,
+      "ratio_spec_to_T0": 0.9971,
+      "num_cycles": 29
+    },
+    {
+      "theta0_deg": 15.0,
+      "period_zc_s": 2.0147,
+      "period_spec_s": 2.0002,
+      "ratio_to_T0": 1.0043,
+      "ratio_spec_to_T0": 0.9971,
+      "num_cycles": 29
+    },
+    {
+      "theta0_deg": 25.0,
+      "period_zc_s": 2.0302,
+      "period_spec_s": 2.0002,
+      "ratio_to_T0": 1.012,
+      "ratio_spec_to_T0": 0.9971,
+      "num_cycles": 28
+    },
+    {
+      "theta0_deg": 35.0,
+      "period_zc_s": 2.0539,
+      "period_spec_s": 2.0691,
+      "ratio_to_T0": 1.0238,
+      "ratio_spec_to_T0": 1.0314,
+      "num_cycles": 28
+    },
+    {
+      "theta0_deg": 45.0,
+      "period_zc_s": 2.0863,
+      "period_spec_s": 2.0691,
+      "ratio_to_T0": 1.04,
+      "ratio_spec_to_T0": 1.0314,
+      "num_cycles": 28
+    },
+    {
+      "theta0_deg": 55.0,
+      "period_zc_s": 2.1281,
+      "period_spec_s": 2.143,
+      "ratio_to_T0": 1.0608,
+      "ratio_spec_to_T0": 1.0683,
+      "num_cycles": 27
+    },
+    {
+      "theta0_deg": 65.0,
+      "period_zc_s": 2.1804,
+      "period_spec_s": 2.143,
+      "ratio_to_T0": 1.0869,
+      "ratio_spec_to_T0": 1.0683,
+      "num_cycles": 26
+    },
+    {
+      "theta0_deg": 75.0,
+      "period_zc_s": 2.2447,
+      "period_spec_s": 2.2224,
+      "ratio_to_T0": 1.119,
+      "ratio_spec_to_T0": 1.1078,
+      "num_cycles": 25
+    },
+    {
+      "theta0_deg": 85.0,
+      "period_zc_s": 2.3228,
+      "period_spec_s": 2.3079,
+      "ratio_to_T0": 1.1579,
+      "ratio_spec_to_T0": 1.1505,
+      "num_cycles": 25
+    },
+    {
+      "theta0_deg": 95.0,
+      "period_zc_s": 2.4174,
+      "period_spec_s": 2.4002,
+      "ratio_to_T0": 1.205,
+      "ratio_spec_to_T0": 1.1965,
+      "num_cycles": 24
+    },
+    {
+      "theta0_deg": 105.0,
+      "period_zc_s": 2.5321,
+      "period_spec_s": 2.5002,
+      "ratio_to_T0": 1.2622,
+      "ratio_spec_to_T0": 1.2463,
+      "num_cycles": 22
+    },
+    {
+      "theta0_deg": 115.0,
+      "period_zc_s": 2.6722,
+      "period_spec_s": 2.7275,
+      "ratio_to_T0": 1.332,
+      "ratio_spec_to_T0": 1.3596,
+      "num_cycles": 21
+    },
+    {
+      "theta0_deg": 125.0,
+      "period_zc_s": 2.8456,
+      "period_spec_s": 2.8574,
+      "ratio_to_T0": 1.4185,
+      "ratio_spec_to_T0": 1.4244,
+      "num_cycles": 20
+    },
+    {
+      "theta0_deg": 135.0,
+      "period_zc_s": 3.0652,
+      "period_spec_s": 3.0003,
+      "ratio_to_T0": 1.5279,
+      "ratio_spec_to_T0": 1.4956,
+      "num_cycles": 18
+    },
+    {
+      "theta0_deg": 145.0,
+      "period_zc_s": 3.3531,
+      "period_spec_s": 3.3336,
+      "ratio_to_T0": 1.6715,
+      "ratio_spec_to_T0": 1.6618,
+      "num_cycles": 17
+    },
+    {
+      "theta0_deg": 155.0,
+      "period_zc_s": 3.7544,
+      "period_spec_s": 3.7503,
+      "ratio_to_T0": 1.8715,
+      "ratio_spec_to_T0": 1.8695,
+      "num_cycles": 15
+    },
+    {
+      "theta0_deg": 165.0,
+      "period_zc_s": 4.3841,
+      "period_spec_s": 4.2861,
+      "ratio_to_T0": 2.1854,
+      "ratio_spec_to_T0": 2.1366,
+      "num_cycles": 12
+    },
+    {
+      "theta0_deg": 175.0,
+      "period_zc_s": 5.7728,
+      "period_spec_s": 6.0005,
+      "ratio_to_T0": 2.8777,
+      "ratio_spec_to_T0": 2.9912,
+      "num_cycles": 9
+    }
+  ]
+}
