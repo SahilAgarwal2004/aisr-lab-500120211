@@ -1,0 +1,135 @@
+# AISR Laboratory Repository — Sahil Agarwal (`500120211`)
+
+- **Student Name:** Sahil Agarwal
+- **SAP ID:** `500120211`
+- **University Roll No.:** Pending confirmation
+- **Batch / Cohort:** `D` (`B.Tech CSE AI & ML B4`)
+- **Laboratory Partner(s):** None — Individual Work
+- **University:** University of Petroleum and Energy Studies (UPES), Dehradun
+- **School / Programme:** School of Computer Science — B.Tech CSE (AI & ML), Semester VII (Autumn 2026–27)
+- **Course:** `CSAI4014` — Algorithms for Intelligent Systems and Robotics
+- **Course Teacher:** Dr. Resham Raj Shivwanshi
+
+---
+
+## Experiment Index & Completion Status
+
+| Exp. | Title | Scheduled Session (Batch D) | Status | Key Artifact |
+|---|---|---|---|---|
+| 1 | Time and Frequency Domain, and the Pendulum | Session 1 (25 Aug 2026) | Executed & Verified | [`exp01-signals/exp01.ipynb`](exp01-signals/exp01.ipynb) |
+| 2 | The Eight Queens Problem | Session 2 (01 Sep 2026) | Executed & Verified | [`exp02-queens/exp02.ipynb`](exp02-queens/exp02.ipynb) |
+| 3 | Breadth-First and Depth-First Search | Session 3 (08 Sep 2026) | Executed & Verified | [`exp03-search/exp03.ipynb`](exp03-search/exp03.ipynb) |
+| 4 | Hill Climbing | Session 3 (08 Sep 2026) | Executed & Verified | [`exp04-hillclimb/exp04.ipynb`](exp04-hillclimb/exp04.ipynb) |
+| 5 | Reinforcement Learning (Tabular Q-Learning) | Session 4 (15 Sep 2026) | Executed & Verified | [`exp05-rl/exp05.ipynb`](exp05-rl/exp05.ipynb) |
+| 6 | A Simple Neural Network | Session 5 (22 Sep 2026) | Executed & Verified | [`exp06-neural/exp06.ipynb`](exp06-neural/exp06.ipynb) |
+| 7 | Mobile Robot Simulation in Webots: Reactive Swarm and Lidar Navigation | Pending confirmation | Blocked in sandbox (awaiting external Webots run & GUI screenshot) | [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md) |
+| 8 | Cross-Embodiment Transfer of a Manipulation Skill (PyBullet) | — | **Deferred** (official source package unavailable) | [`exp08-xembody/NOTES.md`](exp08-xembody/NOTES.md) |
+
+> **Note:** Batch D dates above reflect the course schedule in `Laboratory_Manual_Exp1-6.pdf` (§1.1), not verified historical execution dates.
+
+---
+
+## Repository Structure
+
+```text
+aisr-lab-500120211/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── exp01-signals/
+│   ├── exp01.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp02-queens/
+│   ├── exp02.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp03-search/
+│   ├── exp03.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp04-hillclimb/
+│   ├── exp04.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp05-rl/
+│   ├── exp05.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp06-neural/
+│   ├── exp06.ipynb
+│   ├── results.json
+│   └── figs/
+├── exp07-webots/
+│   ├── controllers/pioneer_lidar_nav/pioneer_lidar_nav.py
+│   ├── runs/
+│   ├── figs/
+│   ├── analyze_exp7.py
+│   └── NOTES.md
+└── exp08-xembody/
+    ├── results/
+    ├── figs/
+    ├── exercises/
+    └── NOTES.md
+```
+
+---
+
+## Environment & Installation
+
+Tested on **macOS 27.0 (`Darwin 27.0.0`, `arm64`, Apple M2)** with **Python 3.12.7**:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Key tested dependency versions (pinned in [`requirements.txt`](requirements.txt)):
+- `numpy==2.5.5`
+- `scipy==1.18.1`
+- `matplotlib==3.11.2`
+- `jupyterlab==4.6.6`
+- `nbclient==0.11.0`, `nbconvert==7.17.2`, `ipykernel==7.4.0`
+
+---
+
+## Running Notebooks (Experiments 1–6)
+
+Execute any notebook from top to bottom on a fresh kernel from inside its directory so relative figure paths resolve cleanly:
+
+```bash
+cd exp01-signals && jupyter nbconvert --to notebook --execute --inplace exp01.ipynb
+```
+
+Repeat similarly for `exp02-queens/exp02.ipynb` through `exp06-neural/exp06.ipynb`.
+
+---
+
+## Experiment 7 (Webots R2025a) Instructions
+
+1. Install **Webots R2025a** (`/Applications/Webots.app` on macOS) and clone the official course repository:
+   ```bash
+   git clone https://github.com/reshamrajs/webots-robotics-sim.git
+   ```
+   (Verified upstream commit: `95c5db2fca5efbaf3923150c16110c0427e87542`.)
+2. Copy the extended controller from `exp07-webots/controllers/pioneer_lidar_nav/pioneer_lidar_nav.py` into `webots-robotics-sim/controllers/pioneer_lidar_nav/` (default `explore=0.0` preserves baseline behaviour; `explore=0.8` enables Exercise 6 visited-cell exploration).
+3. Run the headless batch simulations (3 repeats per setting, 120 s for swarm, 180 s for Pioneer) via `tools/run_experiment.py`, copy the generated CSVs into `exp07-webots/runs/`, and run:
+   ```bash
+   python3 exp07-webots/analyze_exp7.py
+   ```
+4. Open `worlds/swarm_arena.wbt` in the Webots GUI and capture a genuine screenshot to `exp07-webots/figs/fig7_1_webots_gui.png`.
+
+---
+
+## Experiment 8 Status
+
+Experiment 8 (`exp08-xembody/`) is **intentionally deferred** because the official instruction package (`AISR-Cross-Embodiment-PyBullet`) has not been provided. Only the directory structure and `NOTES.md` placeholder are present.
+
+---
+
+## Sources & AI Assistance Disclosure
+
+- **Professor-provided course materials:** `Laboratory_Manual_Exp1-6.pdf`, `AISR_Lab_Report_Guidelines.pdf`, `AISR_Sample_Lab_Report.docx`, and `https://github.com/reshamrajs/webots-robotics-sim` (Dr. Resham Raj Shivwanshi, UPES Dehradun).
+- **Reference textbooks & software documentation:** Oppenheim & Schafer (*Discrete-Time Signal Processing*), Åström & Murray (*Feedback Systems*), Russell & Norvig (*Artificial Intelligence: A Modern Approach*), Sutton & Barto (*Reinforcement Learning: An Introduction*), Michel (*Webots*), and official NumPy/SciPy/Matplotlib documentation.
+- **AI assistants:** ChatGPT (used by the student to structure the assignment execution prompt) and Antigravity (used to scaffold notebooks, execute verification checks, prepare Experiment 7 analysis scripts, and draft report text/formatting). All generated code and outputs remain subject to personal review and viva verification by Sahil Agarwal.
