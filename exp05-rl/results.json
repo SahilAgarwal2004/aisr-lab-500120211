@@ -1,0 +1,478 @@
+{
+  "table_5_1": {
+    "grid_dimensions": "5 x 7",
+    "walls": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "start": [
+      4,
+      0
+    ],
+    "goal": [
+      0,
+      6
+    ],
+    "pit": [
+      2,
+      6
+    ],
+    "reward_structure": "Goal +10.0, Step -0.1, Pit -10.0",
+    "alpha": 0.5,
+    "gamma": 0.95,
+    "episodes": 600,
+    "step_cap": 120,
+    "seed": 0
+  },
+  "table_5_2": [
+    {
+      "eps": 0.01,
+      "mean_return_last_100": 9.08,
+      "overall_mean_return": 8.9092,
+      "goal_reached_episodes": 597,
+      "pit_hit_episodes": 2,
+      "greedy_path_reaches_goal": true,
+      "greedy_path_steps": 10,
+      "greedy_path_return": 9.1,
+      "start_path_is_optimal": true,
+      "optimal_cells_count": 26,
+      "total_non_terminal_cells": 28,
+      "non_optimal_cells": [
+        {
+          "cell": [
+            3,
+            1
+          ],
+          "learned": "v",
+          "optimal": [
+            "^"
+          ],
+          "visits": 42,
+          "q_values": [
+            -0.4467,
+            -0.4461,
+            -0.4894,
+            -0.4473
+          ]
+        },
+        {
+          "cell": [
+            3,
+            3
+          ],
+          "learned": "<",
+          "optimal": [
+            "^",
+            ">"
+          ],
+          "visits": 27,
+          "q_values": [
+            -0.2999,
+            -0.328,
+            -0.2819,
+            -0.2895
+          ]
+        }
+      ],
+      "unvisited_cells": [],
+      "comment": "Highest final return, but minimal exploration leaves 2 off-path cells suboptimal."
+    },
+    {
+      "eps": 0.1,
+      "mean_return_last_100": 8.997,
+      "overall_mean_return": 8.7445,
+      "goal_reached_episodes": 595,
+      "pit_hit_episodes": 4,
+      "greedy_path_reaches_goal": true,
+      "greedy_path_steps": 10,
+      "greedy_path_return": 9.1,
+      "start_path_is_optimal": true,
+      "optimal_cells_count": 26,
+      "total_non_terminal_cells": 28,
+      "non_optimal_cells": [
+        {
+          "cell": [
+            2,
+            3
+          ],
+          "learned": "<",
+          "optimal": [
+            "^"
+          ],
+          "visits": 23,
+          "q_values": [
+            -0.2599,
+            -0.2738,
+            -0.2378,
+            -0.2378
+          ]
+        },
+        {
+          "cell": [
+            4,
+            6
+          ],
+          "learned": "v",
+          "optimal": [
+            "^",
+            "<"
+          ],
+          "visits": 22,
+          "q_values": [
+            -0.2537,
+            -0.2378,
+            -0.2682,
+            -0.2378
+          ]
+        }
+      ],
+      "unvisited_cells": [],
+      "comment": "High final return; 2 off-path cells remain suboptimal due to limited exploration."
+    },
+    {
+      "eps": 0.2,
+      "mean_return_last_100": 8.858,
+      "overall_mean_return": 8.5828,
+      "goal_reached_episodes": 595,
+      "pit_hit_episodes": 4,
+      "greedy_path_reaches_goal": true,
+      "greedy_path_steps": 10,
+      "greedy_path_return": 9.1,
+      "start_path_is_optimal": true,
+      "optimal_cells_count": 28,
+      "total_non_terminal_cells": 28,
+      "non_optimal_cells": [],
+      "unvisited_cells": [],
+      "comment": "Balanced exploration: learns optimal policy in all 28/28 non-terminal cells."
+    },
+    {
+      "eps": 0.5,
+      "mean_return_last_100": 7.442,
+      "overall_mean_return": 6.5125,
+      "goal_reached_episodes": 554,
+      "pit_hit_episodes": 46,
+      "greedy_path_reaches_goal": true,
+      "greedy_path_steps": 10,
+      "greedy_path_return": 9.1,
+      "start_path_is_optimal": true,
+      "optimal_cells_count": 28,
+      "total_non_terminal_cells": 28,
+      "non_optimal_cells": [],
+      "unvisited_cells": [],
+      "comment": "Learns optimal policy in all 28/28 cells, but random actions depress earned return."
+    }
+  ],
+  "optional_eps_0_05_check": {
+    "eps": 0.05,
+    "mean_return_last_100": 8.857,
+    "goal_reached_episodes": 586,
+    "pit_hit_episodes": 13,
+    "greedy_path_reaches_goal": true,
+    "greedy_path_steps": 10,
+    "greedy_path_return": 9.1,
+    "start_path_is_optimal": true,
+    "optimal_cells_count": 27,
+    "total_non_terminal_cells": 28,
+    "non_optimal_cells": [
+      {
+        "cell": [
+          3,
+          3
+        ],
+        "learned": "v",
+        "optimal": [
+          "^",
+          ">"
+        ],
+        "visits": 31,
+        "q_values": [
+          -0.2612,
+          6.1725,
+          -0.2819,
+          -0.2701
+        ]
+      }
+    ],
+    "unvisited_cells": []
+  },
+  "policy_grid_eps_0_20": [
+    [
+      ">",
+      ">",
+      ">",
+      ">",
+      ">",
+      ">",
+      "G"
+    ],
+    [
+      ">",
+      "^",
+      "#",
+      "^",
+      "#",
+      "^",
+      "^"
+    ],
+    [
+      "^",
+      "^",
+      "#",
+      "^",
+      "#",
+      "^",
+      "P"
+    ],
+    [
+      "^",
+      "^",
+      "#",
+      "^",
+      ">",
+      "^",
+      "<"
+    ],
+    [
+      "^",
+      ">",
+      ">",
+      "^",
+      ">",
+      "^",
+      "<"
+    ]
+  ],
+  "start_to_goal_path_eps_0_20": {
+    "reaches_goal": true,
+    "terminal_state": [
+      0,
+      6
+    ],
+    "steps": 10,
+    "undiscounted_return": 9.1,
+    "discounted_return": 5.562992916695309,
+    "path": [
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ]
+  },
+  "value_iteration": {
+    "optimal_discounted_return_start": 5.562993,
+    "optimal_steps_start": 10,
+    "optimal_undiscounted_return_start": 9.1,
+    "total_non_terminal_cells": 28,
+    "tie_states_count": 10,
+    "tie_states": [
+      {
+        "cell": [
+          1,
+          0
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          1,
+          5
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          2,
+          0
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          3,
+          0
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          3,
+          3
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          4,
+          0
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          4,
+          1
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          4,
+          3
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          4,
+          4
+        ],
+        "optimal_actions": [
+          "^",
+          ">"
+        ]
+      },
+      {
+        "cell": [
+          4,
+          6
+        ],
+        "optimal_actions": [
+          "^",
+          "<"
+        ]
+      }
+    ],
+    "V_star": [
+      [
+        7.2854,
+        7.7741,
+        8.2885,
+        8.83,
+        9.4,
+        10.0,
+        0.0
+      ],
+      [
+        6.8211,
+        7.2854,
+        0.0,
+        8.2885,
+        0.0,
+        9.4,
+        10.0
+      ],
+      [
+        6.38,
+        6.8211,
+        0.0,
+        7.7741,
+        0.0,
+        8.83,
+        0.0
+      ],
+      [
+        5.961,
+        6.38,
+        0.0,
+        7.2854,
+        7.7741,
+        8.2885,
+        7.7741
+      ],
+      [
+        5.563,
+        5.961,
+        6.38,
+        6.8211,
+        7.2854,
+        7.7741,
+        7.2854
+      ]
+    ],
+    "eps_0_20_all_cells_optimal": true,
+    "eps_0_20_non_optimal_cells": [],
+    "eps_0_20_unvisited_cells": []
+  }
+}
