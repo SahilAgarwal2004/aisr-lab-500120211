@@ -2,13 +2,14 @@
 
 - **Student Name:** Sahil Agarwal
 - **SAP ID:** `500120211`
-- **University Roll No.:** Pending confirmation
+- **University Roll No.:** `R2142230855`
 - **Batch / Cohort:** `D` (`B.Tech CSE AI & ML B4`)
 - **Laboratory Partner(s):** None — Individual Work
 - **University:** University of Petroleum and Energy Studies (UPES), Dehradun
 - **School / Programme:** School of Computer Science — B.Tech CSE (AI & ML), Semester VII (Autumn 2026–27)
 - **Course:** `CSAI4014` — Algorithms for Intelligent Systems and Robotics
 - **Course Teacher:** Dr. Resham Raj Shivwanshi
+- **GitHub Repository:** https://github.com/SahilAgarwal2004/aisr-lab-500120211
 
 ---
 
@@ -133,3 +134,4 @@ Experiment 8 (`exp08-xembody/`) is **intentionally deferred** because the offici
 - **Professor-provided course materials:** `Laboratory_Manual_Exp1-6.pdf`, `AISR_Lab_Report_Guidelines.pdf`, `AISR_Sample_Lab_Report.docx`, and `https://github.com/reshamrajs/webots-robotics-sim` (Dr. Resham Raj Shivwanshi, UPES Dehradun).
 - **Reference textbooks & software documentation:** Oppenheim & Schafer (*Discrete-Time Signal Processing*), Åström & Murray (*Feedback Systems*), Russell & Norvig (*Artificial Intelligence: A Modern Approach*), Sutton & Barto (*Reinforcement Learning: An Introduction*), Michel (*Webots*), and official NumPy/SciPy/Matplotlib documentation.
 - **AI assistants:** ChatGPT (used by the student to structure the assignment execution prompt) and Antigravity (used to scaffold notebooks, execute verification checks, prepare Experiment 7 analysis scripts, and draft report text/formatting). All generated code and outputs remain subject to personal review and viva verification by Sahil Agarwal.
+
