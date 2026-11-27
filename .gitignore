@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+env/
+aisr-venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary / build artifacts
+*.tmp
+*.bak
+*.log
+_experiment_*.wbt
+
+# External simulator clones, binaries, and private course/report drafts
+_external/
+report/
+*.dmg
+*.zip
+*.pdf
+*.docx
+REQUIREMENTS_CHECKLIST.md
+PROGRESS.md
+RUN_LOG.md
+VIVA_PREPARATION.md
+FINAL_AUDIT.md
+
