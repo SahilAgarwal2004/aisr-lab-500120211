@@ -1,0 +1,111 @@
+{
+  "table_6_1": {
+    "network_shape": "2-4-1",
+    "activation_functions": "Sigmoid (hidden and output)",
+    "initialisation": "W1, W2 ~ N(0, 1); b1, b2 = 0",
+    "seed": 1,
+    "epochs": 20000,
+    "loss_function": "Mean Squared Error (MSE)"
+  },
+  "convergence_criterion": "final_mse < 1e-3 and max_abs_error < 0.1",
+  "gradient_check": {
+    "finite_difference_eps": 1e-06,
+    "max_relative_error": 4.070716399016723e-09,
+    "per_parameter_relative_error": {
+      "W1": 4.070716399016723e-09,
+      "b1": 9.408094040549105e-10,
+      "W2": 4.945950897898492e-10,
+      "b2": 3.5713723949710684e-10
+    },
+    "passed_threshold_1e_8": true
+  },
+  "table_6_2": [
+    {
+      "learning_rate": 0.05,
+      "final_mse": 0.002314658210960213,
+      "max_abs_error": 0.05821422168797672,
+      "converged": false,
+      "first_epoch_mse_below_1e3": null,
+      "peak_mse": 0.2748629616482994,
+      "peak_epoch": 0,
+      "behaviour": "Still descending after 20,000 epochs; did not meet convergence criterion (MSE >= 1e-3)."
+    },
+    {
+      "learning_rate": 0.5,
+      "final_mse": 0.00011143992983732874,
+      "max_abs_error": 0.01312958304979982,
+      "converged": true,
+      "first_epoch_mse_below_1e3": 3374,
+      "peak_mse": 0.2748629616482994,
+      "peak_epoch": 0,
+      "behaviour": "Converged cleanly below threshold (MSE < 1e-3, max|o-y| < 0.1)."
+    },
+    {
+      "learning_rate": 2.0,
+      "final_mse": 2.45515495129839e-05,
+      "max_abs_error": 0.006247332792301757,
+      "converged": true,
+      "first_epoch_mse_below_1e3": 844,
+      "peak_mse": 0.2748629616482994,
+      "peak_epoch": 0,
+      "behaviour": "Converged fastest among standard rates with lowest MSE in Table 6.2 and smooth surface."
+    }
+  ],
+  "lr_10_0_check": {
+    "learning_rate": 10.0,
+    "final_mse": 5.806853437172764e-06,
+    "max_abs_error": 0.00317673323518891,
+    "converged": true,
+    "first_epoch_mse_below_1e3": 193,
+    "peak_mse": 0.4300781014804387,
+    "peak_epoch": 1,
+    "first_15_epochs_mse": [
+      0.274863,
+      0.430078,
+      0.24916,
+      0.249035,
+      0.249316,
+      0.255923,
+      0.327554,
+      0.419996,
+      0.24917,
+      0.254621,
+      0.29296,
+      0.370992,
+      0.293618,
+      0.338433,
+      0.310199
+    ],
+    "behaviour": "Exhibits initial overshoot/oscillation (peak MSE 0.4301 at epoch 1), then settles and converges."
+  },
+  "table_6_3_best_run_lr_2_0": [
+    {
+      "x1": 0,
+      "x2": 0,
+      "target": 0,
+      "predicted_3dp": "0.004",
+      "predicted_raw": 0.0035568771163928124
+    },
+    {
+      "x1": 0,
+      "x2": 1,
+      "target": 1,
+      "predicted_3dp": "0.995",
+      "predicted_raw": 0.9947385911196487
+    },
+    {
+      "x1": 1,
+      "x2": 0,
+      "target": 1,
+      "predicted_3dp": "0.996",
+      "predicted_raw": 0.9956591207334449
+    },
+    {
+      "x1": 1,
+      "x2": 1,
+      "target": 0,
+      "predicted_3dp": "0.006",
+      "predicted_raw": 0.006247332792301757
+    }
+  ]
+}
