@@ -203,7 +203,7 @@ def main():
         }
         plot_trajectory_pair(os.path.join(RUNS_DIR, ex6_runs[0]["file"]),
                              os.path.join(FIGS_DIR, "fig7_4b_exercise6_explore.png"),
-                             "Exercise 6: Pioneer with Exploration Memory")
+                             "Ex. 6 (explore=0.8)")
 
     with open(os.path.join(HERE, "results.json"), "w") as f:
         json.dump(summary, f, indent=2)

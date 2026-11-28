@@ -1,0 +1,624 @@
+{
+  "updated_at": "2026-11-28T15:01:46+05:30",
+  "webots_home": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/Webots-R2025a-nightly.app",
+  "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+  "upstream_repo": "https://github.com/reshamrajs/webots-robotics-sim",
+  "upstream_commit": "95c5db2fca5efbaf3923150c16110c0427e87542",
+  "runs": [
+    {
+      "run_id": "swarm_default_r1",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_default_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_default_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_default_r1.log",
+      "sha256": "3028467f8ff812d73a4d62300a7ac459b5ea0022666192472564b4caea6aea37",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "swarm_default_r2",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_default_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_default_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_default_r2.log",
+      "sha256": "3028467f8ff812d73a4d62300a7ac459b5ea0022666192472564b4caea6aea37",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "swarm_default_r3",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_default_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_default_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_default_r3.log",
+      "sha256": "3028467f8ff812d73a4d62300a7ac459b5ea0022666192472564b4caea6aea37",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "swarm_cruise-0.9_r1",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "cruise=0.9",
+      "parameters": [
+        "cruise=0.9"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_cruise-0.9_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_cruise-0.9_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_cruise-0.9_r1.log",
+      "sha256": "3af57a83bab4250b01c702ef8ee0f1710d7bc64a502e49edb66f99f493b277bc",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "swarm_cruise-0.9_r2",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "cruise=0.9",
+      "parameters": [
+        "cruise=0.9"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_cruise-0.9_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_cruise-0.9_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_cruise-0.9_r2.log",
+      "sha256": "3af57a83bab4250b01c702ef8ee0f1710d7bc64a502e49edb66f99f493b277bc",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "swarm_cruise-0.9_r3",
+      "group": "Part A",
+      "world": "swarm",
+      "setting": "cruise=0.9",
+      "parameters": [
+        "cruise=0.9"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/swarm_cruise-0.9_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/swarm_cruise-0.9_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/swarm_cruise-0.9_r3.log",
+      "sha256": "3af57a83bab4250b01c702ef8ee0f1710d7bc64a502e49edb66f99f493b277bc",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_default_r1",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 1,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_default_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_default_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_default_r1.log",
+      "sha256": "01d77437a0d154b27d68956ddf11aa742b3b5368acf58565ba8a41d03ab2308c",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_default_r2",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 2,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_default_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_default_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_default_r2.log",
+      "sha256": "01d77437a0d154b27d68956ddf11aa742b3b5368acf58565ba8a41d03ab2308c",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_default_r3",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "default",
+      "parameters": [],
+      "repeat": 3,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_default_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_default_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_default_r3.log",
+      "sha256": "01d77437a0d154b27d68956ddf11aa742b3b5368acf58565ba8a41d03ab2308c",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_bubble-0.15_r1",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "bubble=0.15",
+      "parameters": [
+        "bubble=0.15"
+      ],
+      "repeat": 1,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_bubble-0.15_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_bubble-0.15_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_bubble-0.15_r1.log",
+      "sha256": "314f8f73d52629fb7d0edb5c40c7c2dd077326c3d03f54c4404d698f67012c9f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_bubble-0.15_r2",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "bubble=0.15",
+      "parameters": [
+        "bubble=0.15"
+      ],
+      "repeat": 2,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_bubble-0.15_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_bubble-0.15_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_bubble-0.15_r2.log",
+      "sha256": "314f8f73d52629fb7d0edb5c40c7c2dd077326c3d03f54c4404d698f67012c9f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_bubble-0.15_r3",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "bubble=0.15",
+      "parameters": [
+        "bubble=0.15"
+      ],
+      "repeat": 3,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_bubble-0.15_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_bubble-0.15_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_bubble-0.15_r3.log",
+      "sha256": "314f8f73d52629fb7d0edb5c40c7c2dd077326c3d03f54c4404d698f67012c9f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_k_turn-0.5_r1",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "k_turn=0.5",
+      "parameters": [
+        "k_turn=0.5"
+      ],
+      "repeat": 1,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_k_turn-0.5_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_k_turn-0.5_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_k_turn-0.5_r1.log",
+      "sha256": "3bb657ddd2d9ab62a13c65f078839f73dd90b3f004e5acc1ea5d2efddef748a1",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_k_turn-0.5_r2",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "k_turn=0.5",
+      "parameters": [
+        "k_turn=0.5"
+      ],
+      "repeat": 2,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_k_turn-0.5_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_k_turn-0.5_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_k_turn-0.5_r2.log",
+      "sha256": "3bb657ddd2d9ab62a13c65f078839f73dd90b3f004e5acc1ea5d2efddef748a1",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "pioneer_k_turn-0.5_r3",
+      "group": "Part B",
+      "world": "pioneer",
+      "setting": "k_turn=0.5",
+      "parameters": [
+        "k_turn=0.5"
+      ],
+      "repeat": 3,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/pioneer_k_turn-0.5_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/pioneer_k_turn-0.5_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/pioneer_k_turn-0.5_r3.log",
+      "sha256": "3bb657ddd2d9ab62a13c65f078839f73dd90b3f004e5acc1ea5d2efddef748a1",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.2_r1",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.2",
+      "parameters": [
+        "cruise=0.2"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.2_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.2_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.2_r1.log",
+      "sha256": "06dff3ebeac452ad19ccd48e7877dc4ac6912ee2e7dcd8b8bf5c4ad9525aac9b",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.2_r2",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.2",
+      "parameters": [
+        "cruise=0.2"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.2_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.2_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.2_r2.log",
+      "sha256": "06dff3ebeac452ad19ccd48e7877dc4ac6912ee2e7dcd8b8bf5c4ad9525aac9b",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.2_r3",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.2",
+      "parameters": [
+        "cruise=0.2"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.2_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.2_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.2_r3.log",
+      "sha256": "06dff3ebeac452ad19ccd48e7877dc4ac6912ee2e7dcd8b8bf5c4ad9525aac9b",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.4_r1",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.4",
+      "parameters": [
+        "cruise=0.4"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.4_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.4_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.4_r1.log",
+      "sha256": "5eefb9b621fc74fc0718420b4f678d9e76bb33908c3e1d21411cc62bb272c37f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.4_r2",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.4",
+      "parameters": [
+        "cruise=0.4"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.4_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.4_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.4_r2.log",
+      "sha256": "5eefb9b621fc74fc0718420b4f678d9e76bb33908c3e1d21411cc62bb272c37f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.4_r3",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.4",
+      "parameters": [
+        "cruise=0.4"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.4_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.4_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.4_r3.log",
+      "sha256": "5eefb9b621fc74fc0718420b4f678d9e76bb33908c3e1d21411cc62bb272c37f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.6_r1",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.6",
+      "parameters": [
+        "cruise=0.6"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.6_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.6_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.6_r1.log",
+      "sha256": "7ad5fdbccfe4eee15998e2b90968eb88b641c7cce6f3c5262cf37a57d8701a07",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.6_r2",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.6",
+      "parameters": [
+        "cruise=0.6"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.6_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.6_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.6_r2.log",
+      "sha256": "7ad5fdbccfe4eee15998e2b90968eb88b641c7cce6f3c5262cf37a57d8701a07",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.6_r3",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.6",
+      "parameters": [
+        "cruise=0.6"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.6_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.6_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.6_r3.log",
+      "sha256": "7ad5fdbccfe4eee15998e2b90968eb88b641c7cce6f3c5262cf37a57d8701a07",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.8_r1",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.8",
+      "parameters": [
+        "cruise=0.8"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.8_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.8_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.8_r1.log",
+      "sha256": "6e4ab697a811bdd127643b78c440a15e06d35bae0a5791e813d244d9ead2dbe5",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.8_r2",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.8",
+      "parameters": [
+        "cruise=0.8"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.8_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.8_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.8_r2.log",
+      "sha256": "6e4ab697a811bdd127643b78c440a15e06d35bae0a5791e813d244d9ead2dbe5",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-0.8_r3",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=0.8",
+      "parameters": [
+        "cruise=0.8"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-0.8_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-0.8_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-0.8_r3.log",
+      "sha256": "6e4ab697a811bdd127643b78c440a15e06d35bae0a5791e813d244d9ead2dbe5",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-1.0_r1",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=1.0",
+      "parameters": [
+        "cruise=1.0"
+      ],
+      "repeat": 1,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-1.0_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-1.0_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-1.0_r1.log",
+      "sha256": "c3e39bbf4b26e1b141fe2525ea382f3b31ff696506fa643199bf52053c8fd98f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-1.0_r2",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=1.0",
+      "parameters": [
+        "cruise=1.0"
+      ],
+      "repeat": 2,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-1.0_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-1.0_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-1.0_r2.log",
+      "sha256": "c3e39bbf4b26e1b141fe2525ea382f3b31ff696506fa643199bf52053c8fd98f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex1_cruise-1.0_r3",
+      "group": "Exercise 1",
+      "world": "swarm",
+      "setting": "cruise=1.0",
+      "parameters": [
+        "cruise=1.0"
+      ],
+      "repeat": 3,
+      "required_duration_s": 120.0,
+      "actual_duration_s": 120.0,
+      "row_count": 1875,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex1_cruise-1.0_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex1_cruise-1.0_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex1_cruise-1.0_r3.log",
+      "sha256": "c3e39bbf4b26e1b141fe2525ea382f3b31ff696506fa643199bf52053c8fd98f",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex6_explore-0.8_r1",
+      "group": "Exercise 6",
+      "world": "pioneer",
+      "setting": "explore=0.8",
+      "parameters": [
+        "explore=0.8"
+      ],
+      "repeat": 1,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex6_explore-0.8_r1.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex6_explore-0.8_r1.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex6_explore-0.8_r1.log",
+      "sha256": "e62494a86cdc3211048b806c3e9f248e1a61b4d419ac2d8bdc0650b037cd39fc",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex6_explore-0.8_r2",
+      "group": "Exercise 6",
+      "world": "pioneer",
+      "setting": "explore=0.8",
+      "parameters": [
+        "explore=0.8"
+      ],
+      "repeat": 2,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex6_explore-0.8_r2.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex6_explore-0.8_r2.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex6_explore-0.8_r2.log",
+      "sha256": "e62494a86cdc3211048b806c3e9f248e1a61b4d419ac2d8bdc0650b037cd39fc",
+      "validation_status": "verified_existing"
+    },
+    {
+      "run_id": "ex6_explore-0.8_r3",
+      "group": "Exercise 6",
+      "world": "pioneer",
+      "setting": "explore=0.8",
+      "parameters": [
+        "explore=0.8"
+      ],
+      "repeat": 3,
+      "required_duration_s": 180.0,
+      "actual_duration_s": 179.84,
+      "row_count": 562,
+      "simulator_version": "Webots version: R2025a Nightly Build 26/11/2026 20bf9e65c87f6e98cea213964014a9fdaadfb058",
+      "csv_path": "exp07-webots/runs/ex6_explore-0.8_r3.csv",
+      "sim_csv_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/ex6_explore-0.8_r3.csv",
+      "log_path": "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/webots-robotics-sim/analysis/runs/logs/ex6_explore-0.8_r3.log",
+      "sha256": "e62494a86cdc3211048b806c3e9f248e1a61b4d419ac2d8bdc0650b037cd39fc",
+      "validation_status": "verified_existing"
+    }
+  ]
+}

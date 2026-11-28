@@ -18,8 +18,9 @@
 2. **Exercise 6 (Escape the loop):** Extended `controllers/pioneer_lidar_nav/pioneer_lidar_nav.py` with wheel-odometry visited-cell memory (`--explore=0.8`; `explore=0.0` preserves baseline behaviour) so the Pioneer breaks out of its reactive closed loop and covers more of the 8 m × 8 m room.
 
 ## Commands Executed (33 Genuine Runs)
-All 33 runs (Part A `default` & `cruise=0.9`, Part B `default`, `bubble=0.15`, `k_turn=0.5`, Exercise 1 sweep `0.2..1.0`, Exercise 6 `explore=0.8`; 3 repeats each) completed with exit code `0` using `tools/run_experiment.py` against `Webots R2025a Nightly Build 26/11/2026`:
+All 33 runs (Part A `default` & `cruise=0.9`, Part B `default`, `bubble=0.15`, `k_turn=0.5`, Exercise 1 sweep `0.2..1.0`, Exercise 6 `explore=0.8`; 3 repeats each) completed with exit code `0` using `tools/run_experiment.py` against `Webots R2025a Nightly Build 26/11/2026`, orchestrated and validated via the resumable manifest runner `run_all_exp7.sh` (`run_manifest.json`, 33/33 verified):
 ```bash
+./_external/webots-robotics-sim/run_all_exp7.sh
 python3 exp07-webots/analyze_exp7.py
 ```
 
