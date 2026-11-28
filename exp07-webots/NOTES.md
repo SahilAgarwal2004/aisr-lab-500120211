@@ -18,7 +18,7 @@
 2. **Exercise 6 (Escape the loop):** Extended `controllers/pioneer_lidar_nav/pioneer_lidar_nav.py` with wheel-odometry visited-cell memory (`--explore=0.8`; `explore=0.0` preserves baseline behaviour) so the Pioneer breaks out of its reactive closed loop and covers more of the 8 m × 8 m room.
 
 ## Commands Executed (33 Genuine Runs)
-All 33 runs (Part A `default` & `cruise=0.9`, Part B `default`, `bubble=0.15`, `k_turn=0.5`, Exercise 1 sweep `0.2..1.0`, Exercise 6 `explore=0.8`; 3 repeats each) completed with exit code `0` using `tools/run_experiment.py` against `Webots R2025a Nightly Build 26/11/2026`, orchestrated and validated via the resumable manifest runner `run_all_exp7.sh` (`run_manifest.json`, 33/33 verified):
+All 33 runs (Part A `default` & `cruise=0.9`, Part B `default`, `bubble=0.15`, `k_turn=0.5`, Exercise 1 sweep `0.2..1.0`, Exercise 6 `explore=0.8`; 3 repeats each) completed cleanly against `Webots R2025a Nightly Build 26/11/2026`, orchestrated and validated via the resumable manifest runner `run_all_exp7.sh` / `run_exp7_batch.py` (`run_manifest.json`, 33/33 verified; omitting `--minimize` in batch execution while upstream `tools/run_experiment.py` retains `--minimize`):
 ```bash
 ./_external/webots-robotics-sim/run_all_exp7.sh
 python3 exp07-webots/analyze_exp7.py
@@ -26,12 +26,12 @@ python3 exp07-webots/analyze_exp7.py
 
 ## Summary of Measured Results (`results.json`)
 - **Part A (120 s swarm, 3 repeats):**
-  - `default`: mean path `6.50 m`, mean speed `0.054 m/s`, worst stuck `2.9%`, coverage `81.3%` (`SD = 0.0`).
+  - `default`: mean path `6.50 m`, mean speed `0.054 m/s`, worst stuck `2.9%`, coverage `81.25%` (`81.2%` in Table 7.1, `SD = 0.0`).
   - `cruise=0.9`: mean path `10.64 m`, mean speed `0.089 m/s`, worst stuck `4.3%`, coverage `81.6%` (`SD = 0.0`).
-- **Part B (180 s Pioneer 3-DX, 3 repeats):**
+- **Part B (180 s Pioneer 3-DX, 3 repeats, timestamps `0.00–179.84 s` at `0.32 s` logger step):**
   - `default`: path `81.95 m`, stuck `0.0%`, coverage `21.1%` (stable closed loop).
   - `bubble=0.15`: path `13.37 m`, stuck `79.1%`, coverage `12.1%` (safety bubble < 0.19 m chassis half-width; clips obstacle).
   - `k_turn=0.5`: path `74.34 m`, stuck `0.0%`, coverage `28.5%` (wider gentle turns shift loop geometry).
-- **Exercise 1 (Cruise sweep `0.2..1.0`):** `0.2 -> 56.3% / 0.3%`, `0.4 -> 77.0% / 1.6%`, `0.6 -> 82.4% / 28.1%`, `0.8 -> 85.2% / 3.5%` (best trade-off), `1.0 -> 86.3% / 16.6%`.
-- **Exercise 6 (`explore=0.8`, 180 s):** path `62.17 m`, stuck `1.4%`, coverage `45.7%` (more than double the `21.1%` baseline coverage; see `figs/fig7_4b_exercise6_explore.png`).
+- **Exercise 1 (Cruise sweep `0.2..1.0`):** `0.2 -> 56.25% (56.2% in Table 7.3) / 0.3%`, `0.4 -> 77.0% / 1.6%`, `0.6 -> 82.4% / 28.1%`, `0.8 -> 85.2% / 3.5%` (best trade-off), `1.0 -> 86.3% / 16.6%`.
+- **Exercise 6 (`explore=0.8`, 180 s):** path `62.17 m`, stuck `1.4%`, coverage `45.7%` (more than double the `21.1%` baseline coverage; see `figs/fig7_5_exercise6_explore.png`).
 - **Note on `SD = 0.0` & Screenshot:** Under deterministic `--no-rendering --batch --mode=fast` execution on an unloaded Apple M2 host, all 3 repeats produced identical trajectories (`SD = 0.0`). `figs/fig7_1_webots_gui.png` is a genuine 3D viewport capture exported directly from the running `swarm_arena.wbt` simulation via `Supervisor.exportImage()` (desktop `screencapture` is unavailable without Screen Recording TCC permission).

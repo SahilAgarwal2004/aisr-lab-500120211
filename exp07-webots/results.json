@@ -1027,7 +1027,9 @@
         }
       ],
       "mean_path_m": 62.16680116282223,
+      "sd_path_m": 0.0,
       "mean_stuck_pct": 1.4260249554367201,
+      "sd_stuck_pct": 0.0,
       "coverage_mean_pct": 45.703125,
       "coverage_sd_pct": 0.0
     }

@@ -197,12 +197,14 @@ def main():
         summary["ex6"]["explore=0.8"] = {
             "runs": ex6_runs,
             "mean_path_m": float(np.mean([r["mean_path_m"] for r in ex6_runs])),
+            "sd_path_m": float(np.std([r["mean_path_m"] for r in ex6_runs], ddof=1)) if len(ex6_runs) > 1 else 0.0,
             "mean_stuck_pct": float(np.mean([r["mean_stuck_pct"] for r in ex6_runs])),
+            "sd_stuck_pct": float(np.std([r["mean_stuck_pct"] for r in ex6_runs], ddof=1)) if len(ex6_runs) > 1 else 0.0,
             "coverage_mean_pct": float(np.mean([r["coverage_pct"] for r in ex6_runs])),
             "coverage_sd_pct": float(np.std([r["coverage_pct"] for r in ex6_runs], ddof=1)) if len(ex6_runs) > 1 else 0.0,
         }
         plot_trajectory_pair(os.path.join(RUNS_DIR, ex6_runs[0]["file"]),
-                             os.path.join(FIGS_DIR, "fig7_4b_exercise6_explore.png"),
+                             os.path.join(FIGS_DIR, "fig7_5_exercise6_explore.png"),
                              "Ex. 6 (explore=0.8)")
 
     with open(os.path.join(HERE, "results.json"), "w") as f:

@@ -109,7 +109,7 @@ Repeat similarly for `exp02-queens/exp02.ipynb` through `exp06-neural/exp06.ipyn
 
 ## Experiment 7 (Webots R2025a Nightly Build 26/11/2026) Notes & Instructions
 
-- **macOS 27 Compatibility Deviation:** Frozen Webots `R2025a` (`2025-02-04`) fails on macOS 27.0 (`Port 1234 is already in use`, Cyberbotics issue `#6976`). Simulations were executed on the official Cyberbotics `R2025a Nightly Build 26/11/2026` (`20bf9e65c87f`, containing `PR #7032`), subject to professor approval, while preserving frozen `/Applications/Webots.app`. Passing `--minimize` also hangs Qt6 `QCocoaEventDispatcher` on macOS 27, so batch runs omit `--minimize`. See [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md).
+- **macOS 27 Compatibility Deviation:** Frozen Webots `R2025a` (`2025-02-04`) fails on macOS 27.0 (`Port 1234 is already in use`, Cyberbotics issue `#6976`). Simulations were executed on the official Cyberbotics `R2025a Nightly Build 26/11/2026` (`20bf9e65c87f`, containing `PR #7032`), subject to professor approval, while preserving frozen `/Applications/Webots.app`. Passing `--minimize` also hangs Qt6 `QCocoaEventDispatcher` on macOS 27, so `run_exp7_batch.py` omits `--minimize` (whereas upstream `tools/run_experiment.py` retains `--minimize`). See [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md).
 
 1. Clone the official course repository:
    ```bash
