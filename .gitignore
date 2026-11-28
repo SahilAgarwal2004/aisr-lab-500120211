@@ -17,11 +17,13 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Credentials and environment files
+# Credentials, signatures, and environment files
 .env
 .env.*
 *.pem
 *.key
+*signature*
+signature.*
 
 # Temporary / build artifacts
 *.tmp

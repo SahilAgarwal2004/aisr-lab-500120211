@@ -1,0 +1,8 @@
+scale,robot_key,max_reach_m,task_coverage_pct,success_rate_pct,mean_steps,median_error_cm
+0.7,kuka_scale_70,0.6612,47.8,30.0,43.83,1.539
+0.75,kuka_scale_75,0.7084,65.6,75.0,44.47,0.304
+0.8,kuka_scale_80,0.7556,85.6,95.0,46.16,0.162
+0.85,kuka_scale_85,0.8028,94.4,100.0,46.65,0.153
+0.9,kuka_scale_90,0.8501,97.8,100.0,47.55,0.141
+0.95,kuka_scale_95,0.8973,100.0,100.0,49.55,0.153
+1.0,kuka_scale_100,0.9445,100.0,100.0,50.55,0.15

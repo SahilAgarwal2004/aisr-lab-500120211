@@ -24,7 +24,7 @@
 | 5 | Reinforcement Learning (Tabular Q-Learning) | Session 4 (15 Sep 2026) | Executed & Verified | [`exp05-rl/exp05.ipynb`](exp05-rl/exp05.ipynb) |
 | 6 | A Simple Neural Network | Session 5 (22 Sep 2026) | Executed & Verified | [`exp06-neural/exp06.ipynb`](exp06-neural/exp06.ipynb) |
 | 7 | Mobile Robot Simulation in Webots: Reactive Swarm and Lidar Navigation | Pending confirmation | Executed & Verified (`R2025a Nightly Build 26/11/2026` — see `NOTES.md`) | [`exp07-webots/NOTES.md`](exp07-webots/NOTES.md) |
-| 8 | Cross-Embodiment Transfer of a Manipulation Skill (PyBullet) | — | **Deferred** (official source package unavailable) | [`exp08-xembody/NOTES.md`](exp08-xembody/NOTES.md) |
+| 8 | Cross-Embodiment Transfer of a Manipulation Skill (PyBullet) | Pending confirmation | Executed & Verified (`aisr-xembody`, Python 3.11 + PyBullet 3.25) | [`exp08-xembody/NOTES.md`](exp08-xembody/NOTES.md) |
 
 > **Note:** Batch D dates above reflect the course schedule in `Laboratory_Manual_Exp1-6.pdf` (§1.1), not verified historical execution dates.
 
@@ -68,9 +68,9 @@ aisr-lab-500120211/
 │   ├── analyze_exp7.py
 │   └── NOTES.md
 └── exp08-xembody/
-    ├── results/
-    ├── figs/
-    ├── exercises/
+    ├── results/       (CSVs for Parts 1–5 + Exercises E1 & E4)
+    ├── figs/          (Figures 8.1–8.7 + setup snapshot & robot view)
+    ├── exercises/     (e1_xarm6_comparison.py, e4_scale_sweep.py)
     └── NOTES.md
 ```
 
@@ -125,15 +125,36 @@ Repeat similarly for `exp02-queens/exp02.ipynb` through `exp06-neural/exp06.ipyn
 
 ---
 
-## Experiment 8 Status
+## Experiment 8 (PyBullet Cross-Embodiment Transfer) Environment & Commands
 
-Experiment 8 (`exp08-xembody/`) is **intentionally deferred** because the official instruction package (`AISR-Cross-Embodiment-PyBullet`) has not been provided. Only the directory structure and `NOTES.md` placeholder are present.
+Experiment 8 runs in a **separate** Python 3.11 environment (`aisr-xembody`) so the Python 3.12 `.venv` for Experiments 1–7 remains untouched:
+
+- **Tested Versions (`osx-arm64`, Apple M2, `conda-forge`):** `Python 3.11.18`, `pybullet==3.25` (API `202010061`), `numpy==2.4.6`, `matplotlib==3.11.2`, `scikit-learn==1.9.1`, `pillow==13.0.0`.
+- **Setup (Route A — recommended conda-forge):**
+  ```bash
+  conda env create -f environment.yml -y
+  conda activate aisr-xembody
+  ```
+  *(If building from source with `pip` on macOS Command Line Tools 16+ hits the PyBullet `zlib/zutil.c` `fdopen` error, install with `CFLAGS="-Dfdopen=fdopen" pip install -r requirements.txt`.)*
+- **Reproduce Baseline (Parts 0–5) & Exercises (E1, E4):**
+  ```bash
+  python experiments/00_check_setup.py
+  python experiments/01_explore_embodiments.py --samples 3000
+  python experiments/02_joint_space_transfer.py --episodes 10
+  python experiments/03_task_space_transfer.py --episodes 20
+  python experiments/04_learn_once_deploy_many.py --source kuka_iiwa --demos 60 --episodes 20
+  python experiments/05_multi_embodiment.py --demos 60 --episodes 20
+  python experiments/04_learn_once_deploy_many.py --source xarm6 --demos 60 --episodes 20   # Exercise E1
+  python exp08-xembody/exercises/e1_xarm6_comparison.py
+  python exp08-xembody/exercises/e4_scale_sweep.py                                         # Exercise E4
+  ```
+- Locally generated baseline + exercise CSVs, figures, and exercise scripts are stored in [`exp08-xembody/`](exp08-xembody/NOTES.md); unmodified simulator modules are omitted per repository policy.
 
 ---
 
 ## Sources & AI Assistance Disclosure
 
-- **Professor-provided course materials:** `Laboratory_Manual_Exp1-6.pdf`, `AISR_Lab_Report_Guidelines.pdf`, `AISR_Sample_Lab_Report.docx`, and `https://github.com/reshamrajs/webots-robotics-sim` (Dr. Resham Raj Shivwanshi, UPES Dehradun).
-- **Reference textbooks & software documentation:** Oppenheim & Schafer (*Discrete-Time Signal Processing*), Åström & Murray (*Feedback Systems*), Russell & Norvig (*Artificial Intelligence: A Modern Approach*), Sutton & Barto (*Reinforcement Learning: An Introduction*), Michel (*Webots*), and official NumPy/SciPy/Matplotlib documentation.
-- **AI assistants:** ChatGPT (used by the student to structure the assignment execution prompt) and Antigravity (used to scaffold notebooks, execute verification checks, prepare Experiment 7 analysis scripts, and draft report text/formatting). All generated code and outputs remain subject to personal review and viva verification by Sahil Agarwal.
+- **Professor-provided course materials:** `Laboratory_Manual_Exp1-6.pdf`, `AISR_Lab_Report_Guidelines.pdf`, `AISR_Sample_Lab_Report.docx`, `https://github.com/reshamrajs/webots-robotics-sim`, and `AISR-Cross-Embodiment-PyBullet` (`README.md`, `MANUAL.md`, `docs/MANUAL.pdf`) (Dr. Resham Raj Shivwanshi, UPES Dehradun).
+- **Reference textbooks & software documentation:** Oppenheim & Schafer (*Discrete-Time Signal Processing*), Åström & Murray (*Feedback Systems*), Russell & Norvig (*Artificial Intelligence: A Modern Approach*), Sutton & Barto (*Reinforcement Learning: An Introduction*), Michel (*Webots*), Open X-Embodiment, Doshi et al. (*CrossFormer*), Laskey et al. (*DART*), Coumans & Bai (*PyBullet*), and official NumPy/SciPy/Matplotlib/scikit-learn documentation.
+- **AI assistants:** ChatGPT (used by the student to structure the assignment execution prompt) and Antigravity (used to scaffold notebooks, execute verification checks, execute Experiment 7 Webots and Experiment 8 PyBullet runs, author Exercise E1/E4/6 scripts, and draft report text/formatting). All generated code and outputs remain subject to personal review and viva verification by Sahil Agarwal.
 
