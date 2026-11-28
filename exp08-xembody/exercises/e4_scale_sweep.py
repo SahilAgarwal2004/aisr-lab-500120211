@@ -1,4 +1,5 @@
 """Exercise E4: Isolated KUKA physical scale sweep (0.70 to 1.00) without modifying baseline code."""
+import argparse
 import csv
 import os
 import sys
@@ -7,16 +8,56 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-import pybullet as p
+
+
+def resolve_sim_root(cli_root=None):
+    """Locate the instructor AISR-Cross-Embodiment-PyBullet directory portably."""
+    repo_root = os.path.dirname(EXP8_DIR)
+    ws_root = os.path.dirname(repo_root)
+    candidates = []
+    if cli_root:
+        candidates.append(cli_root)
+    for env_var in ("AISR_XEMBODY_DIR", "XEMBODY_ROOT"):
+        val = os.environ.get(env_var)
+        if val:
+            candidates.append(val)
+    candidates.extend([
+        os.path.join(ws_root, "_external", "AISR-Cross-Embodiment-PyBullet-work"),
+        os.path.join(ws_root, "AISR-Cross-Embodiment-PyBullet-main"),
+        os.path.join(ws_root, "AISR-Cross-Embodiment-PyBullet"),
+        os.path.join(repo_root, "AISR-Cross-Embodiment-PyBullet"),
+    ])
+    for cand in candidates:
+        p_dir = os.path.abspath(os.path.expanduser(cand))
+        if os.path.isdir(os.path.join(p_dir, "xembody")):
+            return p_dir
+    raise SystemExit(
+        "Could not locate the instructor AISR-Cross-Embodiment-PyBullet package (missing 'xembody/').\n"
+        "Pass --sim-root <path>, set AISR_XEMBODY_DIR=<path>, or place AISR-Cross-Embodiment-PyBullet(-main) alongside this repository."
+    )
+
+
+def build_parser():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument(
+        "--sim-root",
+        default=None,
+        help="Path to AISR-Cross-Embodiment-PyBullet directory containing xembody/",
+    )
+    return ap
+
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXP8_DIR = os.path.dirname(HERE)
 RESULTS_DIR = os.path.join(EXP8_DIR, "results")
 FIGS_DIR = os.path.join(EXP8_DIR, "figs")
-SIM_ROOT = "/Users/sahilagarwal/Desktop/Assignment/aisr/_external/AISR-Cross-Embodiment-PyBullet-work"
+
+_args = build_parser().parse_args()
+SIM_ROOT = resolve_sim_root(_args.sim_root)
 if SIM_ROOT not in sys.path:
     sys.path.insert(0, SIM_ROOT)
 
+import pybullet as p
 from xembody import World, expert_action
 from xembody.robots import DOWN, EMBODIMENTS
 from xembody.rollout import evaluate, summarise

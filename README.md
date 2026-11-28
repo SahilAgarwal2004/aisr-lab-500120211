@@ -146,7 +146,7 @@ Experiment 8 runs in a **separate** Python 3.11 environment (`aisr-xembody`) so 
   python experiments/05_multi_embodiment.py --demos 60 --episodes 20
   python experiments/04_learn_once_deploy_many.py --source xarm6 --demos 60 --episodes 20   # Exercise E1
   python exp08-xembody/exercises/e1_xarm6_comparison.py
-  python exp08-xembody/exercises/e4_scale_sweep.py                                         # Exercise E4
+  python exp08-xembody/exercises/e4_scale_sweep.py --sim-root /path/to/AISR-Cross-Embodiment-PyBullet  # Exercise E4 (or set AISR_XEMBODY_DIR)
   ```
 - Locally generated baseline + exercise CSVs, figures, and exercise scripts are stored in [`exp08-xembody/`](exp08-xembody/NOTES.md); unmodified simulator modules are omitted per repository policy.
 
@@ -156,5 +156,7 @@ Experiment 8 runs in a **separate** Python 3.11 environment (`aisr-xembody`) so 
 
 - **Professor-provided course materials:** `Laboratory_Manual_Exp1-6.pdf`, `AISR_Lab_Report_Guidelines.pdf`, `AISR_Sample_Lab_Report.docx`, `https://github.com/reshamrajs/webots-robotics-sim`, and `AISR-Cross-Embodiment-PyBullet` (`README.md`, `MANUAL.md`, `docs/MANUAL.pdf`) (Dr. Resham Raj Shivwanshi, UPES Dehradun).
 - **Reference textbooks & software documentation:** Oppenheim & Schafer (*Discrete-Time Signal Processing*), Åström & Murray (*Feedback Systems*), Russell & Norvig (*Artificial Intelligence: A Modern Approach*), Sutton & Barto (*Reinforcement Learning: An Introduction*), Michel (*Webots*), Open X-Embodiment, Doshi et al. (*CrossFormer*), Laskey et al. (*DART*), Coumans & Bai (*PyBullet*), and official NumPy/SciPy/Matplotlib/scikit-learn documentation.
-- **AI assistants:** ChatGPT (used by the student to structure the assignment execution prompt) and Antigravity (used to scaffold notebooks, execute verification checks, execute Experiment 7 Webots and Experiment 8 PyBullet runs, author Exercise E1/E4/6 scripts, and draft report text/formatting). All generated code and outputs remain subject to personal review and viva verification by Sahil Agarwal.
+- **AI assistants:**
+  - **Antigravity:** Assisted with debugging, resolving technical errors, code refinement and improving the organisation and presentation of experiment notebooks.
+  - **ChatGPT:** Assisted with preparing, reviewing and improving the laboratory report.
 

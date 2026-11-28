@@ -1,8 +1,10 @@
-# Virtual environments
+# Virtual environments and machine-specific editor configs
 .venv/
 venv/
 env/
 aisr-venv/
+.vscode/
+pyrightconfig.json
 
 # Python caches
 __pycache__/

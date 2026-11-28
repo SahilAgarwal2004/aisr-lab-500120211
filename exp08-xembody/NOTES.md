@@ -23,7 +23,7 @@ Inside `_external/AISR-Cross-Embodiment-PyBullet-work/` using `/opt/anaconda3/en
 6. `python experiments/05_multi_embodiment.py --demos 60 --episodes 20` -> `results/05_multi_embodiment.csv`, `figs/05_multi_embodiment.png`
 7. `python experiments/06_side_by_side_demo.py --gif --policy results/models/bc_agnostic_kuka_iiwa.pkl --episodes 3` -> `06_side_by_side.gif`
 8. **Exercise E1 (`xarm6` source):** `python experiments/04_learn_once_deploy_many.py --source xarm6 --demos 60 --episodes 20` and `python exercises/e1_xarm6_comparison.py` -> `results/04_learn_once_deploy_many_xarm6.csv`, `results/e1_source_comparison.csv`, `figs/fig8_6_e1_source_comparison.png`
-9. **Exercise E4 (isolated KUKA scale sweep `0.70` to `1.00`):** `python exercises/e4_scale_sweep.py` -> `results/e4_scale_sweep.csv`, `figs/fig8_7_e4_scale_sweep.png`
+9. **Exercise E4 (isolated KUKA scale sweep `0.70` to `1.00`):** `python exercises/e4_scale_sweep.py --sim-root /path/to/AISR-Cross-Embodiment-PyBullet` (or set `AISR_XEMBODY_DIR` / `XEMBODY_ROOT`, or place the clone under `_external/`) -> `results/e4_scale_sweep.csv`, `figs/fig8_7_e4_scale_sweep.png`
 
 ## Key Measured Results
 - **Part 1 (`01_embodiments.csv`):** `kuka_iiwa` (`7` DOF, `0.945 m`, `100.0%`), `franka_panda` (`7` DOF, `0.944 m`, `100.0%`), `xarm6` (`6` DOF, `0.759 m`, `100.0%`), `kuka_mini` (`7` DOF, `0.662 m`, `47.8%`).
