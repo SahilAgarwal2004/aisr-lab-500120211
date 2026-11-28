@@ -121,7 +121,7 @@ Repeat similarly for `exp02-queens/exp02.ipynb` through `exp06-neural/exp06.ipyn
    ```bash
    python3 exp07-webots/analyze_exp7.py
    ```
-4. `exp07-webots/figs/fig7_1_webots_gui.png` holds a genuine 3D viewport capture of `worlds/swarm_arena.wbt` exported from the live Webots simulation via `Supervisor.exportImage()`.
+4. `exp07-webots/figs/fig7_1_webots_gui.png` holds a genuine application-window screenshot of `worlds/swarm_arena.wbt` running in `Webots R2025a Nightly Build 26/11/2026` (scene tree, simulation toolbar, robots, obstacles, and controller console).
 
 ---
 
