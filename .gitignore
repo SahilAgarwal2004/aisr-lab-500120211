@@ -33,6 +33,11 @@ signature.*
 *.log
 _experiment_*.wbt
 
+# Local editor / type-checker config (machine-specific paths)
+.vscode/
+pyrightconfig.json
+pyrefly.toml
+
 # External simulator clones, binaries, and private course/report drafts
 _external/
 report/

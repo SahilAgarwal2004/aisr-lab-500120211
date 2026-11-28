@@ -107,7 +107,7 @@ def main():
 
     rows = []
     for sc in scales:
-        key = f"kuka_scale_{int(round(sc * 100))}"
+        key = f"kuka_scale_{round(sc * 100)}"
         EMBODIMENTS[key] = dict(
             label=f"KUKA iiwa ({sc:.2f}x scale)",
             urdf="kuka_iiwa/model.urdf",
